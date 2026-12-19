@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T02:56+02:00",
+ "updated": "2026-12-19T03:11+02:00",
  "kind": "stories",
  "items": [
   {
    "title": "Удар 37 БПЛА по Ильскому НПЗ на Кубани: горит установка АТ-5 и резервуарный парк",
-   "source": "Обозреватель ⚠",
+   "source": "DW на русском",
    "sources": [
     "tZE ⚠ непроверенный",
     "DW на русском",
@@ -13,25 +13,9 @@
    ],
    "count": 4,
    "topic": "Украина",
-   "time": "2026-12-19T12:00+02:00",
-   "url": "https://news.obozrevatel.com/section-russia/news-zsu-znovu-urazyly-ilskyy-npz-na-kubani-detali-i-video-18-12-2026.html",
+   "time": "2026-12-19T00:56+02:00",
+   "url": "https://www.dw.com/ru/дроны-всу-атаковали-краснодарский-край-и-ростовскую-область/a-80265299?maca=rus-rss-ru-all-1126-xml-mrss",
    "since": "2026-12-16T05:59+02:00",
-   "status": "развивается"
-  },
-  {
-   "title": "Крымский мост атакован ракетами и дронами, движение поездов и транспорта остановлено",
-   "source": "Українська правда",
-   "sources": [
-    "DW на русском",
-    "Українська правда",
-    "Kyiv Independent",
-    "tZE ⚠ непроверенный"
-   ],
-   "count": 5,
-   "topic": "Украина",
-   "time": "2026-12-18T12:00+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/18/8068294/",
-   "since": "2026-12-18T04:01+02:00",
    "status": "развивается"
   },
   {
@@ -49,8 +33,112 @@
    "status": "развивается"
   },
   {
-   "title": "Зеленский просит Трампа продлить перемирие после 8 января, Песков: режим распространится на Черное море",
+   "title": "Крымский мост снова атакован ракетами и дронами, движение поездов остановлено",
+   "source": "DW на русском",
+   "sources": [
+    "DW на русском",
+    "Українська правда",
+    "Kyiv Independent"
+   ],
+   "count": 4,
+   "topic": "Украина",
+   "time": "2026-12-18T09:11+02:00",
+   "url": "https://www.dw.com/ru/крымский-мост-вновь-атакован-движение-транспорта-остановлено/a-80260530?maca=rus-rss-ru-all-1126-xml-mrss",
+   "since": "2026-12-18T04:01+02:00",
+   "status": "развивается"
+  },
+  {
+   "title": "Дрон атаковал танкер Oris Sofi у берегов Румынии, силы ЕС досмотрели теневой танкер в Аденском заливе",
    "source": "Українська правда",
+   "sources": [
+    "Kyiv Independent",
+    "Українська правда",
+    "DW на русском"
+   ],
+   "count": 4,
+   "topic": "Мир",
+   "time": "2026-12-19T02:18+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/18/8068438/",
+   "since": "2026-12-14T02:07+02:00",
+   "status": "развивается"
+  },
+  {
+   "title": "Удары РФ по Харькову: два шахеда попали в Салтовский и Киевский районы",
+   "source": "Межа",
+   "sources": [
+    "Межа"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-19T01:18+02:00",
+   "url": "https://mezha.net/ua/news/mezha-b282b9392be2ef8ea5172b17_u_harkovi_povidomili/",
+   "since": "2026-12-19T00:54+02:00",
+   "status": "развивается"
+  },
+  {
+   "title": "Российский удар по Запорожью: погибли 1 человек и двое ранены, повреждена многоэтажка",
+   "source": "Українська правда",
+   "sources": [
+    "Kyiv Independent",
+    "Українська правда"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-19T03:00+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/19/8068456/",
+   "since": "2026-12-13T23:21+02:00",
+   "status": "новое"
+  },
+  {
+   "title": "AP реконструировала удар ФАБ-3000 по укрытию в Комышувахе, при котором погибли 72 человека",
+   "source": "Українська правда",
+   "sources": [
+    "Обозреватель ⚠",
+    "Українська правда"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-19T00:50+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/18/8068419/",
+   "since": "2026-12-18T20:11+02:00",
+   "status": "развивается"
+  },
+  {
+   "title": "Залужный подал заявление об увольнении с поста посла в Великобритании, решение за Зеленским",
+   "source": "Українська правда",
+   "sources": [
+    "Financial Times",
+    "DW на русском",
+    "Kyiv Independent",
+    "Обозреватель ⚠",
+    "Реальний Київ",
+    "Українська правда"
+   ],
+   "count": 6,
+   "topic": "Украина",
+   "time": "2026-12-18T21:36+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/18/8068421/",
+   "since": "2026-12-18T19:17+02:00",
+   "status": "развивается"
+  },
+  {
+   "title": "Русские войска оставили Добропилье, украинские силы зачистили город против 4-кратного перевеса",
+   "source": "Kyiv Independent",
+   "sources": [
+    "Реальний Київ",
+    "Kyiv Independent",
+    "Українська правда"
+   ],
+   "count": 5,
+   "topic": "Украина",
+   "time": "2026-12-18T23:40+02:00",
+   "url": "https://kyivindependent.com/dobropillia-in-donetsk-oblast-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukrainian-military-says/",
+   "since": "2026-12-17T22:32+02:00",
+   "status": "развивается"
+  },
+  {
+   "title": "Зеленский просит Трампа продлить перемирие после 8 января, Песков: режим распространится на Черное море",
+   "source": "Межа",
    "sources": [
     "DW на русском",
     "Kyiv Independent",
@@ -60,25 +148,64 @@
    "count": 5,
    "topic": "Украина",
    "time": "2026-12-18T19:18+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/18/8068385/",
+   "url": "https://mezha.net/ua/news/mezha-6e1c36cf7a6c79e5004bf5d1_zelenskiy_obgovoriv_iz/",
    "since": "2026-12-14T19:47+02:00",
    "status": "развивается"
   },
   {
-   "title": "Залужный подал заявление об увольнении с поста посла в Британии, решение за Зеленским",
+   "title": "Герасимов: НАТО может за месяц развернуть у границ РФ до 300 тысяч военных",
+   "source": "DW на русском",
+   "sources": [
+    "DW на русском"
+   ],
+   "count": 1,
+   "topic": "Украина",
+   "time": "2026-12-18T22:02+02:00",
+   "url": "https://www.dw.com/ru/герасимов-нато-за-месяц-развернет-у-границ-рф-до-300-тысяч-военных/a-80265130?maca=rus-rss-ru-all-1126-xml-mrss",
+   "since": "2026-12-17T20:37+02:00",
+   "status": "развивается"
+  },
+  {
+   "title": "Рубио перестал отвечать на звонки Зеленского, в Госдепе называют это странной историей",
    "source": "Kyiv Independent",
    "sources": [
-    "DW на русском",
     "Kyiv Independent",
-    "Обозреватель ⚠",
-    "Реальний Київ",
-    "Українська правда"
+    "15min",
+    "Обозреватель ⚠"
+   ],
+   "count": 3,
+   "topic": "Украина",
+   "time": "2026-12-18T12:02+02:00",
+   "url": "https://kyivindependent.com/weird-story-ukraine-denies-rubio-has-stopped-taking-zelenskys-calls/",
+   "since": "2026-12-16T00:24+02:00",
+   "status": "развивается"
+  },
+  {
+   "title": "Бёрнем представил план замены Палаты лордов сенатом наций, король выразил озабоченность",
+   "source": "DW на русском",
+   "sources": [
+    "Financial Times",
+    "DW на русском"
    ],
    "count": 5,
-   "topic": "Украина",
-   "time": "2026-12-18T20:18+02:00",
-   "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/",
-   "since": "2026-12-18T19:17+02:00",
+   "topic": "Мир",
+   "time": "2026-12-18T20:16+02:00",
+   "url": "https://www.dw.com/ru/премьер-британии-бёрнем-хочет-заменить-палату-лордов-сенатом-наций/a-80259066?maca=rus-rss-ru-all-1126-xml-mrss",
+   "since": "2026-12-17T19:27+02:00",
+   "status": "развивается"
+  },
+  {
+   "title": "Выборы в Литве в марте 2027: 17 партий, 40 комитетов и более 13 тысяч кандидатов",
+   "source": "LRT English",
+   "sources": [
+    "LRT (LT)",
+    "LRT English"
+   ],
+   "count": 6,
+   "topic": "Литва",
+   "time": "2026-12-18T21:54+02:00",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3148286/seventeen-parties-40-political-committees-to-contest-lithuania-s-2027-local-elections",
+   "since": "2026-12-17T15:53+02:00",
    "status": "развивается"
   },
   {
@@ -89,7 +216,7 @@
     "Verslo žinios",
     "Made in Vilnius"
    ],
-   "count": 3,
+   "count": 4,
    "topic": "Литва",
    "time": "2026-12-18T10:17+02:00",
    "url": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
@@ -113,102 +240,45 @@
    "status": "развивается"
   },
   {
+   "title": "Киевская власть: с 21 декабря бесплатный проезд в коммунальном транспорте",
+   "source": "Українська правда",
+   "sources": [
+    "Українська правда"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-18T16:43+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/17/8068234/",
+   "since": "2026-12-14T20:42+02:00",
+   "status": "развивается"
+  },
+  {
    "title": "Конгресс США преодолел вето Трампа и обязал раскрыть файлы по делу Эпштейна",
    "source": "Financial Times",
    "sources": [
-    "Обозреватель ⚠",
-    "Financial Times",
     "DW на русском",
     "Українська правда",
+    "Financial Times",
     "15min"
    ],
-   "count": 7,
+   "count": 4,
    "topic": "Мир",
-   "time": "2026-12-18T08:55+02:00",
+   "time": "2026-12-18T00:38+02:00",
    "url": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
    "since": "2026-12-17T07:53+02:00",
    "status": "развивается"
   },
   {
-   "title": "Бёрнем представил план замены Палаты лордов сенатом наций, король выразил озабоченность",
-   "source": "DW на русском",
-   "sources": [
-    "Financial Times",
-    "DW на русском"
-   ],
-   "count": 8,
-   "topic": "Мир",
-   "time": "2026-12-18T20:16+02:00",
-   "url": "https://www.dw.com/ru/премьер-британии-бёрнем-хочет-заменить-палату-лордов-сенатом-наций/a-80259066?maca=rus-rss-ru-all-1126-xml-mrss",
-   "since": "2026-12-17T18:45+02:00",
-   "status": "новое"
-  },
-  {
-   "title": "ЕЦБ повысил ставку на 0,25 п.п. до 2,75%, прогнозы инфляции пересмотрены вверх",
+   "title": "Лутник обвинил Бессента в прогалинах экспортного контроля по чипам Nvidia, демократы требуют расследования дела Хуанга",
    "source": "Financial Times",
-   "sources": [
-    "Financial Times"
-   ],
-   "count": 1,
-   "topic": "Мир",
-   "time": "2026-12-17T18:47+02:00",
-   "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-   "since": "2026-12-17T18:47+02:00",
-   "status": "новое"
-  },
-  {
-   "title": "Выборы в Литве в марте 2027: 17 партий, 40 комитетов и более 13 тысяч кандидатов",
-   "source": "LRT English",
-   "sources": [
-    "LRT English",
-    "LRT (LT)"
-   ],
-   "count": 6,
-   "topic": "Литва",
-   "time": "2026-12-18T21:54+02:00",
-   "url": "https://www.lrt.lt/en/news-in-english/19/3148286/seventeen-parties-40-political-committees-to-contest-lithuania-s-2027-local-elections",
-   "since": "2026-12-17T15:53+02:00",
-   "status": "развивается"
-  },
-  {
-   "title": "Расистское нападение на одиннадцатилетнюю девочку в троллейбусе Вильнюса вызвало обсуждение",
-   "source": "Made in Vilnius",
-   "sources": [
-    "Made in Vilnius",
-    "LRT English"
-   ],
-   "count": 2,
-   "topic": "Литва",
-   "time": "2026-12-18T15:00+02:00",
-   "url": "https://madeinvilnius.lt/transportas/viesasis-transportas/po-incidento-vilniaus-troleibuse-aiskeja-kodel-vairuotojai-ne-visada-gali-isikisti/",
-   "since": "2026-12-14T12:55+02:00",
-   "status": "новое"
-  },
-  {
-   "title": "AP реконструировала удар ФАБ-3000 по укрытию в Комышувахе, при котором погибли 72 человека",
-   "source": "Українська правда",
-   "sources": [
-    "Обозреватель ⚠",
-    "Українська правда"
-   ],
-   "count": 2,
-   "topic": "Украина",
-   "time": "2026-12-19T00:50+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/18/8068419/",
-   "since": "2026-12-18T20:11+02:00",
-   "status": "развивается"
-  },
-  {
-   "title": "Nvidia и экспортный контроль: Лутник обвинил Бессента, Демократы требуют расследовать дело Хуанга",
-   "source": "Межа",
    "sources": [
     "Межа",
     "Financial Times"
    ],
-   "count": 4,
+   "count": 3,
    "topic": "Технологии",
-   "time": "2026-12-19T01:28+02:00",
-   "url": "https://mezha.net/ua/news/mezha-0642dd4d3175269e06e11102_u_nvidia_zayavili/",
+   "time": "2026-12-18T03:01+02:00",
+   "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
    "since": "2026-12-15T16:28+02:00",
    "status": "развивается"
   },
@@ -221,7 +291,7 @@
     "DW на русском",
     "Українська правда"
    ],
-   "count": 5,
+   "count": 4,
    "topic": "Мир",
    "time": "2026-12-19T01:25+02:00",
    "url": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/",
@@ -229,105 +299,79 @@
    "status": "развивается"
   },
   {
-   "title": "Русские войска оставили Добропилье, украинские силы зачистили город против 4-кратного перевеса",
-   "source": "Kyiv Independent",
-   "sources": [
-    "Kyiv Independent",
-    "Українська правда"
-   ],
-   "count": 4,
-   "topic": "Украина",
-   "time": "2026-12-18T20:48+02:00",
-   "url": "https://kyivindependent.com/dobropillia-in-donetsk-oblast-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukrainian-military-says/",
-   "since": "2026-12-17T22:32+02:00",
-   "status": "новое"
-  },
-  {
-   "title": "Украина и Молдова приблизились к членству в ЕС, Украина отделяет переговоры от Молдовы",
-   "source": "DW на русском",
-   "sources": [
-    "DW на русском",
-    "Kyiv Independent"
-   ],
-   "count": 2,
-   "topic": "Украина",
-   "time": "2026-12-18T21:05+02:00",
-   "url": "https://www.dw.com/ru/украина-и-молдова-приблизились-к-членству-в-ес-что-дальше/a-80264955?maca=rus-rss-ru-all-1126-xml-mrss",
-   "since": "2026-12-17T00:42+02:00",
-   "status": "новое"
-  },
-  {
-   "title": "Зеленский обсуждает с Рубио и Трампом переговоры, Politico: Рубио перестал отвечать на звонки",
+   "title": "Украина поразила производство 250 ракет Искандер на заводе Морозова в Ленинградской области",
    "source": "Kyiv Independent",
    "sources": [
     "Kyiv Independent",
     "15min",
-    "Обозреватель ⚠"
-   ],
-   "count": 3,
-   "topic": "Украина",
-   "time": "2026-12-18T12:02+02:00",
-   "url": "https://kyivindependent.com/weird-story-ukraine-denies-rubio-has-stopped-taking-zelenskys-calls/",
-   "since": "2026-12-16T00:24+02:00",
-   "status": "развивается"
-  },
-  {
-   "title": "Дрон атаковал танкер Oris Sofi у берегов Румынии, ЕС досмотрел теневой танкер в Аденском заливе",
-   "source": "Українська правда",
-   "sources": [
-    "Kyiv Independent",
-    "Українська правда",
-    "DW на русском"
-   ],
-   "count": 4,
-   "topic": "Мир",
-   "time": "2026-12-19T02:18+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/18/8068438/",
-   "since": "2026-12-14T02:07+02:00",
-   "status": "развивается"
-  },
-  {
-   "title": "Киевская городская власть: с 21 декабря бесплатный проезд в коммунальном транспорте",
-   "source": "Українська правда",
-   "sources": [
     "Українська правда"
    ],
-   "count": 2,
+   "count": 4,
    "topic": "Украина",
-   "time": "2026-12-18T16:43+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/17/8068234/",
-   "since": "2026-12-14T20:42+02:00",
+   "time": "2026-12-17T22:03+02:00",
+   "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
+   "since": "2026-12-17T17:41+02:00",
    "status": "новое"
   },
   {
-   "title": "Герасимов: НАТО может за месяц развернуть у границ РФ до 300 тысяч военных",
-   "source": "DW на русском",
+   "title": "Путин увеличил численность российской армии до 2 443 830 военнослужащих",
+   "source": "Kyiv Independent",
    "sources": [
-    "DW на русском",
-    "Обозреватель ⚠"
+    "15min",
+    "Kyiv Independent",
+    "DW на русском"
    ],
    "count": 3,
-   "topic": "Мир",
-   "time": "2026-12-18T22:02+02:00",
-   "url": "https://www.dw.com/ru/герасимов-нато-за-месяц-развернет-у-границ-рф-до-300-тысяч-военных/a-80265130?maca=rus-rss-ru-all-1126-xml-mrss",
-   "since": "2026-12-17T20:37+02:00",
-   "status": "развивается"
+   "topic": "Украина",
+   "time": "2026-12-18T17:12+02:00",
+   "url": "https://kyivindependent.com/putin-increases-size-of-russian-army-for-5th-time-in-2026/",
+   "since": "2026-12-18T15:31+02:00",
+   "status": "новое"
   },
   {
-   "title": "Межа: удары РФ по Харькову, два шахеда попали в Салтовский и Киевский районы",
+   "title": "Полиция Косова и протесты после задержания экс-премьера Харадиная",
    "source": "Межа",
    "sources": [
+    "Межа",
+    "DW на русском"
+   ],
+   "count": 2,
+   "topic": "Мир",
+   "time": "2026-12-18T09:50+02:00",
+   "url": "https://mezha.net/ua/news/mezha-8806ecf346715bf953f267de_protestuvalniki_zitknulisya_z/",
+   "since": "2026-12-18T05:32+02:00",
+   "status": "новое"
+  },
+  {
+   "title": "Русские удары по Днепру: пострадали люди, поврежден колледж культуры и храм",
+   "source": "Українська правда",
+   "sources": [
+    "Обозреватель ⚠",
+    "Українська правда"
+   ],
+   "count": 4,
+   "topic": "Украина",
+   "time": "2026-12-18T22:06+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/18/8068447/",
+   "since": "2026-12-17T22:16+02:00",
+   "status": "новое"
+  },
+  {
+   "title": "На Хортице горит храм Покрови в комплексе Запорожская Сечь",
+   "source": "Межа",
+   "sources": [
+    "Kyiv Independent",
     "Межа"
    ],
    "count": 2,
    "topic": "Украина",
-   "time": "2026-12-19T01:18+02:00",
-   "url": "https://mezha.net/ua/news/mezha-c6ab70d00623eefc65721dc3_rf_atakuvala_dronami/",
-   "since": "2026-12-19T00:54+02:00",
-   "status": "развивается"
+   "time": "2026-12-18T14:26+02:00",
+   "url": "https://mezha.net/ua/news/mezha-822b182d4462fea763a3aa6c_na_hortici_gorit/",
+   "since": "2026-12-18T09:50+02:00",
+   "status": "новое"
   },
   {
-   "title": "Атака БПЛА на Ростов-на-Дону",
+   "title": "Российские СМИ сообщают, что при атаке БПЛА на Ростов-на-Дону повреждены три многоквартирных дома и пострадал человек",
    "source": "Коммерсантъ (RU)",
    "sources": [
     "РИА Новости (RU)",
@@ -342,33 +386,20 @@
    "status": "развивается"
   },
   {
-   "title": "Взрыв в Харькове",
-   "source": "РИА Новости (RU)",
-   "sources": [
-    "РИА Новости (RU)"
-   ],
-   "count": 2,
-   "topic": "Версия РФ",
-   "time": "2026-12-19T01:28+02:00",
-   "url": "https://ria.ru/20261219/harkov-2139656987.html",
-   "ru": true,
-   "status": "развивается"
-  },
-  {
-   "title": "Удары по энергетике Украины и судам ВСУ",
+   "title": "Минобороны РФ заявило о ночных ударах БПЛА по объектам энергетики и транспорта Украины и по судам ВСУ",
    "source": "Минобороны РФ (RU)",
    "sources": [
     "Минобороны РФ (RU)"
    ],
-   "count": 2,
+   "count": 4,
    "topic": "Версия РФ",
-   "time": "2026-12-18T17:05+02:00",
-   "url": "https://t.me/mod_russia/70081",
+   "time": "2026-12-18T20:31+02:00",
+   "url": "https://t.me/mod_russia/70047",
    "ru": true,
    "status": "развивается"
   },
   {
-   "title": "Еврокомиссия о проверке виз и морской торговле",
+   "title": "Еврокомиссия рекомендовала странам Шенгена перепроверить визы россиян; Кремль предостерег ЕС от ограничения морской торговли",
    "source": "Коммерсантъ (RU)",
    "sources": [
     "Коммерсантъ (RU)"
@@ -381,18 +412,30 @@
    "status": "развивается"
   },
   {
-   "title": "Ограничения в аэропортах Перми, Уфы и Оренбурга",
+   "title": "Коммерсантъ сообщает, что беспилотники атаковали два торговых судна в территориальных водах Румынии в Черном море",
+   "source": "Коммерсантъ (RU)",
+   "sources": [
+    "Коммерсантъ (RU)"
+   ],
+   "count": 1,
+   "topic": "Версия РФ",
+   "time": "2026-12-19T01:30+02:00",
+   "url": "https://www.kommersant.ru/doc/9203434",
+   "ru": true,
+   "status": "новое"
+  },
+  {
+   "title": "ТАСС: Галузин заявил, что РФ не допустит «шахматных игр» вокруг Калининградской области",
    "source": "ТАСС (RU)",
    "sources": [
-    "РИА Новости (RU)",
     "ТАСС (RU)"
    ],
-   "count": 5,
+   "count": 1,
    "topic": "Версия РФ",
-   "time": "2026-12-19T01:09+02:00",
-   "url": "https://tass.ru/ekonomika/28434319",
+   "time": "2026-12-19T01:00+02:00",
+   "url": "https://tass.ru/politika/28434331",
    "ru": true,
-   "status": "развивается"
+   "status": "новое"
   }
  ]
 }

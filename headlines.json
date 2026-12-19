@@ -1,125 +1,213 @@
 {
- "updated": "2026-12-19T02:19+02:00",
+ "updated": "2026-12-19T02:26+02:00",
+ "kind": "stories",
  "items": [
   {
-   "title": "Трамп назвал чипы тайваньского производства «сделанными в Китае»",
-   "source": "Межа",
-   "topic": "Украина",
-   "time": "2026-12-19T02:14+02:00",
-   "url": "https://mezha.net/ua/news/mezha-8a26e62dd61458d66847a0e0_tramp_nazvav_chipi/",
-   "original": "Трамп назвав чипи тайванського виробництва «зробленими в Китаї»"
-  },
-  {
-   "title": "Meta планирует делиться с Facebook и Instagram итогами интересов пользователей Muse",
-   "source": "Межа",
-   "topic": "Украина",
-   "time": "2026-12-19T02:09+02:00",
-   "url": "https://mezha.net/ua/news/mezha-016de7b952680239562edfe5_meta_planuie_dilitisya/",
-   "original": "Meta планує ділитися з Facebook та Instagram підсумками інтересів користувачів Muse"
-  },
-  {
-   "title": "🚨 Киевская область — воздушная тревога Угроза БПЛА 👉 Реальный Киев | Отправить новость",
-   "source": "Реальний Київ",
-   "topic": "Киев",
-   "time": "2026-12-19T01:59+02:00",
-   "url": "https://t.me/kievreal1/145685",
-   "original": "🚨 Київська область — повітряна тривога Загроза БПЛА 👉 Реальний Київ | Надіслати новину"
-  },
-  {
-   "title": "Взрывы на оборонном заводе в Сербии: число погибших достигло 16",
+   "title": "Ильский НПЗ в Краснодарском крае: удар дронов, горит установка АТ-5 и резервуарный парк",
    "source": "DW на русском",
-   "topic": "Мир и экономика",
-   "time": "2026-12-19T01:59+02:00",
-   "url": "https://www.dw.com/ru/взрывы-на-оборонном-заводе-в-сербии-число-погибших-достигло-16/a-80265359?maca=rus-rss-ru-all-1126-xml-mrss",
-   "original": "Взрывы на оборонном заводе в Сербии: число погибших достигло 16"
-  },
-  {
-   "title": "🚨 Киевская область — воздушная тревога Угроза БПЛА 👉 Реальный Киев | Отправить новость",
-   "source": "Реальний Київ",
-   "topic": "Киев",
-   "time": "2026-12-19T01:04+02:00",
-   "url": "https://t.me/kievreal1/145683",
-   "original": "🚨 Київська область — повітряна тривога Загроза БПЛА 👉 Реальний Київ | Надіслати новину"
-  },
-  {
-   "title": "Луиджи Манджione приговорён к 35 годам за убийство главы UnitedHealthcare",
-   "source": "Financial Times",
-   "topic": "Мир и экономика",
-   "time": "2026-12-19T00:58+02:00",
-   "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
-   "original": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief"
-  },
-  {
-   "title": "Дроны ВСУ атаковали Краснодарский край и Ростовскую область",
-   "source": "DW на русском",
-   "topic": "Мир и экономика",
-   "time": "2026-12-19T00:56+02:00",
+   "sources": [
+    "tZE ⚠ непроверенный",
+    "DW на русском",
+    "Обозреватель ⚠",
+    "Kyiv Independent"
+   ],
+   "count": 4,
+   "topic": "Украина",
+   "time": "2026-12-19T12:00+02:00",
    "url": "https://www.dw.com/ru/дроны-всу-атаковали-краснодарский-край-и-ростовскую-область/a-80265299?maca=rus-rss-ru-all-1126-xml-mrss",
-   "original": "Дроны ВСУ атаковали Краснодарский край и Ростовскую область"
+   "status": "новое"
   },
   {
-   "title": "Американский солдат, ставивший на захват Мадуро, осуждён по делу о торговле на Polymarket",
-   "source": "Financial Times",
-   "topic": "Мир и экономика",
-   "time": "2026-12-19T00:32+02:00",
-   "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-   "original": "US soldier who bet on Maduro capture convicted in Polymarket trading case"
-  },
-  {
-   "title": "Российская армия ударила по Запорожью: двое пострадавших, повреждена многоэтажка",
-   "source": "Українська правда",
-   "topic": "Украина",
-   "time": "2026-12-19T00:27+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/19/8068456/",
-   "original": "Російська армія вдарила по Запоріжжю: двоє постраждалих, пошкоджена багатоповерхівка"
-  },
-  {
-   "title": "Вырос солнечные, влажные и тёплые погоды",
-   "source": "15min",
-   "topic": "Литва",
-   "time": "2026-12-19T00:06+02:00",
-   "url": "https://www.15min.lt/naujiena/aktualu/orai/vyraus-debesuoti-dregni-ir-silti-orai-60-2832444?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "original": "Vyraus debesuoti, drėgni ir šilti orai"
-  },
-  {
-   "title": "Волстритский ралли продолжается: инвесторы ещё смелее вкладываются в ИИ",
-   "source": "Verslo žinios",
-   "topic": "Литва: экономика",
-   "time": "2026-12-18T23:23+02:00",
-   "url": "https://www.vz.lt/rinkos/2026/12/18/volstrito-ralis-tesiasi-investuotojams-dar-drasiau-investuojant-i-di-594447",
-   "original": "Volstrito ralis tęsiasi investuotojams dar drąsiau investuojant į DI"
-  },
-  {
-   "title": "Украина, по сообщениям, атаковала Ильский нефтеперерабатывающий завод России",
+   "title": "Дроны атаковали три судна у побережья Румынии в Черном море",
    "source": "Kyiv Independent",
+   "sources": [
+    "Kyiv Independent",
+    "Українська правда"
+   ],
+   "count": 2,
    "topic": "Украина",
-   "time": "2026-12-18T23:05+02:00",
-   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/",
-   "original": "Ukraine reportedly strikes Russia's Ilsky oil refinery"
+   "time": "2026-12-19T02:18+02:00",
+   "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
+   "status": "новое"
   },
   {
-   "title": "Российские солдаты привязали её к столбу и предлагали прохожим пинать: Ирина отомстила им",
-   "source": "15min",
-   "topic": "Литва",
-   "time": "2026-12-18T23:01+02:00",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/rusijos-kariai-ja-pririso-prie-stulpo-ir-siule-praeiviams-spardyti-iryna-jiems-atkersijo-57-2832100?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "original": "Rusijos kariai ją pririšo prie stulpo ir siūlė praeiviams spardyti: Iryna jiems atkeršijo"
+   "title": "Залужный подал заявление об отставке с поста посла Украины в Британии",
+   "source": "Kyiv Independent",
+   "sources": [
+    "Financial Times",
+    "DW на русском",
+    "Kyiv Independent",
+    "Обозреватель ⚠",
+    "Реальний Київ",
+    "Українська правда"
+   ],
+   "count": 6,
+   "topic": "Украина",
+   "time": "2026-12-18T21:36+02:00",
+   "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/",
+   "status": "новое"
   },
   {
-   "title": "v2.1.353",
-   "source": "Claude Code releases",
-   "topic": "Технологии / AI",
-   "time": "2026-12-18T22:34+02:00",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-   "original": "v2.1.353"
+   "title": "Зеленский предложил США продлить перемирие с РФ после 8 января; Песков: Черное море включено",
+   "source": "Kyiv Independent",
+   "sources": [
+    "DW на русском",
+    "Kyiv Independent",
+    "Українська правда",
+    "Межа"
+   ],
+   "count": 8,
+   "topic": "Украина",
+   "time": "2026-12-18T19:18+02:00",
+   "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+   "status": "новое"
   },
   {
-   "title": "РФ атаковала жилые дома в Житомире: пострадали четыре человека",
+   "title": "Камышеваха: РФ сбросила 3-тонную бомбу на укрытие, погибли 72 человека",
    "source": "Українська правда",
+   "sources": [
+    "Обозреватель ⚠",
+    "Українська правда"
+   ],
+   "count": 2,
    "topic": "Украина",
-   "time": "2026-12-18T22:10+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/18/8068449/",
-   "original": "РФ атакувала житлові будинки в Житомирі: постраждали четверо людей"
+   "time": "2026-12-19T00:50+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/18/8068419/",
+   "status": "новое"
+  },
+  {
+   "title": "Добропилье очищено от российских войск, по словам Украины",
+   "source": "Kyiv Independent",
+   "sources": [
+    "Kyiv Independent",
+    "Українська правда"
+   ],
+   "count": 4,
+   "topic": "Украина",
+   "time": "2026-12-18T20:48+02:00",
+   "url": "https://kyivindependent.com/dobropillia-in-donetsk-oblast-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukrainian-military-says/",
+   "status": "новое"
+  },
+  {
+   "title": "Путин увеличил численность армии РФ до 2 443 830 человек",
+   "source": "Kyiv Independent",
+   "sources": [
+    "15min",
+    "Kyiv Independent",
+    "DW на русском",
+    "Обозреватель ⚠"
+   ],
+   "count": 4,
+   "topic": "Мир",
+   "time": "2026-12-18T17:12+02:00",
+   "url": "https://kyivindependent.com/putin-increases-size-of-russian-army-for-5th-time-in-2026/",
+   "status": "новое"
+  },
+  {
+   "title": "Уязвимость Microsoft: киберинциденты в литовских организациях",
+   "source": "LRT English",
+   "sources": [
+    "Made in Vilnius",
+    "Межа",
+    "LRT English",
+    "Verslo žinios"
+   ],
+   "count": 7,
+   "topic": "Литва",
+   "time": "2026-12-18T19:30+02:00",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3148073/cyber-incidents-linked-to-microsoft-vulnerability-affect-11-lithuanian-organisations",
+   "status": "новое"
+  },
+  {
+   "title": "Orlen остановил АЗС в Литве после кибератаки на польский концерн",
+   "source": "LRT English",
+   "sources": [
+    "LRT English",
+    "Verslo žinios",
+    "Made in Vilnius"
+   ],
+   "count": 4,
+   "topic": "Литва",
+   "time": "2026-12-18T10:17+02:00",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+   "status": "новое"
+  },
+  {
+   "title": "Выборы в самоуправление Литвы в марте 2027: 17 партий, 40 комитетов, более 13 тыс. кандидатов",
+   "source": "LRT English",
+   "sources": [
+    "LRT English",
+    "LRT (LT)"
+   ],
+   "count": 6,
+   "topic": "Литва",
+   "time": "2026-12-18T16:27+02:00",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3148286/seventeen-parties-40-political-committees-to-contest-lithuania-s-2027-local-elections",
+   "status": "новое"
+  },
+  {
+   "title": "Суд присудил мигранту 3 тыс. евро за условия в регистрационном центре Литвы",
+   "source": "LRT (LT)",
+   "sources": [
+    "15min",
+    "LRT (LT)"
+   ],
+   "count": 2,
+   "topic": "Литва",
+   "time": "2026-12-18T17:33+02:00",
+   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3148418/lvat-migrantui-del-netinkamu-salygu-registracijos-centruose-priteise-3-tukst-euru",
+   "status": "новое"
+  },
+  {
+   "title": "Нацгвардия Украины расширяет набор иностранцев: более 1800 в строю",
+   "source": "Kyiv Independent",
+   "sources": [
+    "Kyiv Independent",
+    "Українська правда"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-18T13:08+02:00",
+   "url": "https://kyivindependent.com/ukraines-national-guard-expands-foreign-recruitment-with-launch-of-new-enlistment-center/",
+   "status": "новое"
+  },
+  {
+   "title": "С 1 января в Украине изменятся налоги и вырастут пенсии для части получателей",
+   "source": "Обозреватель ⚠",
+   "sources": [
+    "Обозреватель ⚠"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-19T02:15+02:00",
+   "url": "https://www.obozrevatel.com/section-ekonomika-glavnaya/fea/news-v-ukrayini-z-1-sichnya-zrostut-pensiyi-komu-i-na-skilky-pidvyshchat-vyplaty-19-12-2026.html",
+   "status": "новое"
+  },
+  {
+   "title": "В Киеве с 21 декабря проезд в коммунальном транспорте будет бесплатным",
+   "source": "Українська правда",
+   "sources": [
+    "Українська правда"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-18T16:43+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/17/8068234/",
+   "status": "новое"
+  },
+  {
+   "title": "Удар по Крымскому мосту: движение поездов и транспорта остановлено",
+   "source": "DW на русском",
+   "sources": [
+    "DW на русском",
+    "Українська правда",
+    "Kyiv Independent"
+   ],
+   "count": 4,
+   "topic": "Украина",
+   "time": "2026-12-18T09:11+02:00",
+   "url": "https://www.dw.com/ru/крымский-мост-вновь-атакован-движение-транспорта-остановлено/a-80260530?maca=rus-rss-ru-all-1126-xml-mrss",
+   "status": "новое"
   }
  ]
 }

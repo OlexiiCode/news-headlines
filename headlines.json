@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:41+02:00",
+ "updated": "2026-12-19T02:49+02:00",
  "kind": "stories",
  "items": [
   {
@@ -18,41 +18,16 @@
    "status": "развивается"
   },
   {
-   "title": "Дроны атаковали три судна у побережья Румынии в Черном море",
+   "title": "Дроны атаковали три судна у побережья Румынии в Чёрном море",
    "source": "Kyiv Independent",
    "sources": [
     "Kyiv Independent"
    ],
    "count": 1,
-   "topic": "Мир",
+   "topic": "Украина",
    "time": "2026-12-19T02:18+02:00",
    "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
    "status": "развивается"
-  },
-  {
-   "title": "Трамп связал вывод 28,500 военных из Южной Кореи с оплатой Сеулом и торговым профицитом",
-   "source": "Межа",
-   "sources": [
-    "Межа"
-   ],
-   "count": 1,
-   "topic": "Мир",
-   "time": "2026-12-19T02:40+02:00",
-   "url": "https://mezha.net/ua/news/mezha-26e472a2b69d036898a8813e_tramp_pogrozhuie_vivesti/",
-   "status": "новое"
-  },
-  {
-   "title": "Тревоги БПЛА и реактивные дроны над Киевской областью: курсы на Ковель, Сарны, Фастов, Бориспиль",
-   "source": "Реальний Київ",
-   "sources": [
-    "Реальний Київ",
-    "Межа"
-   ],
-   "count": 27,
-   "topic": "Украина",
-   "time": "2026-12-19T01:59+02:00",
-   "url": "https://t.me/kievreal1/145609",
-   "status": "новое"
   },
   {
    "title": "Залужный подал заявление об увольнении с поста посла Украины в Великобритании",
@@ -71,22 +46,7 @@
    "status": "развивается"
   },
   {
-   "title": "Зеленский предложил США продлить перемирие с Россией после 8 января",
-   "source": "Межа",
-   "sources": [
-    "DW на русском",
-    "Kyiv Independent",
-    "Межа",
-    "Українська правда"
-   ],
-   "count": 5,
-   "topic": "Украина",
-   "time": "2026-12-18T19:18+02:00",
-   "url": "https://mezha.net/ua/news/mezha-6e1c36cf7a6c79e5004bf5d1_zelenskiy_obgovoriv_iz/",
-   "status": "развивается"
-  },
-  {
-   "title": "Европейские дипломаты советуют Зеленскому смягчить риторику в отношении Трампа",
+   "title": "Европейские дипломаты советуют Зеленскому смягчить тон в отношении Трампа",
    "source": "Українська правда",
    "sources": [
     "Обозреватель ⚠",
@@ -96,37 +56,91 @@
    "topic": "Украина",
    "time": "2026-12-19T00:25+02:00",
    "url": "https://www.pravda.com.ua/news/2026/12/18/8068435/",
+   "status": "развивается"
+  },
+  {
+   "title": "Зеленский просит Трампа продлить режим прекращения огня после 8 января",
+   "source": "Українська правда",
+   "sources": [
+    "DW на русском",
+    "Kyiv Independent",
+    "Межа",
+    "Українська правда"
+   ],
+   "count": 5,
+   "topic": "Украина",
+   "time": "2026-12-18T19:18+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/18/8068385/",
+   "status": "развивается"
+  },
+  {
+   "title": "Удар по Камышевахе: AP восстановили атаку, 72 погибших, ФАБ-3000 с детонатором с задержкой",
+   "source": "Українська правда",
+   "sources": [
+    "Обозреватель ⚠",
+    "Українська правда"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-19T00:50+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/18/8068419/",
+   "status": "развивается"
+  },
+  {
+   "title": "Удар по Крымскому мосту, движение поездов остановлено",
+   "source": "Українська правда",
+   "sources": [
+    "DW на русском",
+    "Українська правда",
+    "Kyiv Independent"
+   ],
+   "count": 4,
+   "topic": "Украина",
+   "time": "2026-12-18T09:11+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/18/8068294/",
    "status": "новое"
   },
   {
-   "title": "Russia обстреляла Харьков, Запорожье, Житомир, Днепр и школу на Винниччине: есть пострадавшие",
+   "title": "Бывший глава Нацгвардии: в Нацгвардии воюют 1800 иностранцев, набор продолжится",
+   "source": "Українська правда",
+   "sources": [
+    "Kyiv Independent",
+    "Українська правда"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-18T13:08+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/18/8068310/",
+   "status": "новое"
+  },
+  {
+   "title": "Русские атаки за сутки: 5 погибших, более 46 раненых по Украине",
+   "source": "Kyiv Independent",
+   "sources": [
+    "Kyiv Independent"
+   ],
+   "count": 1,
+   "topic": "Украина",
+   "time": "2026-12-18T12:38+02:00",
+   "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/",
+   "status": "новое"
+  },
+  {
+   "title": "Удары по Харькову, Запорожью, Днепру, Житомиру: есть пострадавшие",
    "source": "Українська правда",
    "sources": [
     "Межа",
     "Українська правда",
     "Обозреватель ⚠"
    ],
-   "count": 10,
+   "count": 7,
    "topic": "Украина",
    "time": "2026-12-19T01:18+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/18/8068449/",
-   "status": "новое"
-  },
-  {
-   "title": "Атака на Кропивницкий, Камышеваху и Краматорск: погибшие и раненые, новые детали удара ФАБ-3000",
-   "source": "Українська правда",
-   "sources": [
-    "Українська правда",
-    "Обозреватель ⚠"
-   ],
-   "count": 6,
-   "topic": "Украина",
-   "time": "2026-12-18T20:16+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/18/8068419/",
+   "url": "https://www.pravda.com.ua/news/2026/12/18/8068447/",
    "status": "развивается"
   },
   {
-   "title": "Украина ударила по заводу Морозова: сорвано производство 250 Искандеров и всех Ярсов",
+   "title": "Украина нанесла удар по заводу Морозова: сорвано производство 250 Искандеров и Ярсов",
    "source": "Українська правда",
    "sources": [
     "Kyiv Independent",
@@ -137,11 +151,54 @@
    "topic": "Украина",
    "time": "2026-12-17T20:21+02:00",
    "url": "https://www.pravda.com.ua/news/2026/12/17/8068235/",
+   "status": "развивается"
+  },
+  {
+   "title": "ЕС утвердил 22-й пакет санкций против России",
+   "source": "Українська правда",
+   "sources": [
+    "Межа",
+    "Kyiv Independent",
+    "Українська правда"
+   ],
+   "count": 3,
+   "topic": "Украина",
+   "time": "2026-12-19T01:25+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/17/8068192/",
    "status": "новое"
   },
   {
-   "title": "Сербия: взрывы на оборонном заводе под Белградом, погибли 16 человек, ЕС выделит 60 млн евро",
-   "source": "15min",
+   "title": "Зеленский: Путин обязан соблюдать перемирие, Рубио не перестал отвечать на звонки",
+   "source": "Обозреватель ⚠",
+   "sources": [
+    "Kyiv Independent",
+    "15min",
+    "Обозреватель ⚠"
+   ],
+   "count": 3,
+   "topic": "Украина",
+   "time": "2026-12-18T12:02+02:00",
+   "url": "https://www.obozrevatel.com/section-politics-news/news-rubio-perestav-vidpovidaty-na-dzvinky-zelenskoho-v-politico-rozkryly-podrobytsi-18-12-2026.html",
+   "status": "новое"
+  },
+  {
+   "title": "Россия увеличила численность армии до 2,443,830 человек",
+   "source": "DW на русском",
+   "sources": [
+    "15min",
+    "Kyiv Independent",
+    "DW на русском",
+    "Обозреватель ⚠"
+   ],
+   "count": 4,
+   "topic": "Мир",
+   "time": "2026-12-18T17:12+02:00",
+   "url": "https://www.dw.com/ru/владимир-путин-вновь-увеличил-численность-вооруженных-сил-рф/a-80262293?maca=rus-rss-ru-all-1126-xml-mrss",
+   "status": "новое"
+  },
+  {
+   "title": "Сербия: взрывы на оборонном заводе под Белградом, погибли 16 человек",
+   "source": "DW на русском",
    "sources": [
     "DW на русском",
     "15min"
@@ -149,11 +206,52 @@
    "count": 3,
    "topic": "Мир",
    "time": "2026-12-19T01:59+02:00",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/vrm-serbijoje-del-sprogimu-gamykloje-zuvo-16-zmoniu-57-2832404?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "url": "https://www.dw.com/ru/ес-выделит-сербии-60-млн-евро-после-взрывов-на-заводе-под-белградом/a-80260302?maca=rus-rss-ru-all-1126-xml-mrss",
+   "status": "развивается"
+  },
+  {
+   "title": "Бундесрат проверит возможность запрета партии АдГ",
+   "source": "Financial Times",
+   "sources": [
+    "Межа",
+    "Financial Times"
+   ],
+   "count": 2,
+   "topic": "Мир",
+   "time": "2026-12-18T09:46+02:00",
+   "url": "https://www.ft.com/content/dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65?syn-25a6b1a6=1",
    "status": "новое"
   },
   {
-   "title": "Литва: 11–15 организаций пострадали от кибератак из-за уязвимости Microsoft; Orlen остановил АЗС",
+   "title": "Конгресс США преодолел вето Трампа на публикацию файлов Эпштейна",
+   "source": "DW на русском",
+   "sources": [
+    "DW на русском",
+    "Українська правда",
+    "Financial Times",
+    "15min"
+   ],
+   "count": 4,
+   "topic": "Мир",
+   "time": "2026-12-18T00:38+02:00",
+   "url": "https://www.dw.com/ru/конгресс-сша-преодолел-вето-трампа-на-раскрытие-файлов-эпштейна/a-80260177?maca=rus-rss-ru-all-1126-xml-mrss",
+   "status": "новое"
+  },
+  {
+   "title": "Лутник и Бессент: споры в администрации Трампа о контроле экспорта чипов Nvidia",
+   "source": "Межа",
+   "sources": [
+    "Financial Times",
+    "Межа"
+   ],
+   "count": 3,
+   "topic": "Мир",
+   "time": "2026-12-18T03:30+02:00",
+   "url": "https://mezha.net/ua/news/mezha-31efd897fd2e5ac075d1ab87_lutnik_zvinuvativ_bessenta/",
+   "status": "новое"
+  },
+  {
+   "title": "Литва: 11 организаций пострадали от кибератак из-за уязвимости Microsoft",
    "source": "LRT English",
    "sources": [
     "Made in Vilnius",
@@ -161,26 +259,41 @@
     "LRT English",
     "Verslo žinios"
    ],
-   "count": 10,
+   "count": 6,
    "topic": "Литва",
    "time": "2026-12-18T13:12+02:00",
    "url": "https://www.lrt.lt/en/news-in-english/19/3148073/cyber-incidents-linked-to-microsoft-vulnerability-affect-11-lithuanian-organisations",
    "status": "развивается"
   },
   {
-   "title": "Иммигранты: Сейм перенёс ЕС Миграционный пакт и изменил закон об иностранцах",
-   "source": "LRT (LT)",
+   "title": "Orlen: кибератака остановила заправки в Литве, семь из 30 возобновили работу",
+   "source": "LRT English",
    "sources": [
+    "LRT English",
+    "Verslo žinios",
+    "Made in Vilnius"
+   ],
+   "count": 4,
+   "topic": "Литва",
+   "time": "2026-12-18T10:17+02:00",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+   "status": "развивается"
+  },
+  {
+   "title": "Литва: Верховный суд и ВРК, избирательная кампания 2027: 17 партий и 40 комитетов",
+   "source": "LRT English",
+   "sources": [
+    "LRT English",
     "LRT (LT)"
    ],
-   "count": 2,
+   "count": 4,
    "topic": "Литва",
-   "time": "2026-12-17T13:35+02:00",
-   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3147212/seimas-perkele-es-migracijos-pakto-reikalavimus-daugiau-patikros-solidarumo-mechanizmas",
+   "time": "2026-12-18T14:36+02:00",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3148286/seventeen-parties-40-political-committees-to-contest-lithuania-s-2027-local-elections",
    "status": "новое"
   },
   {
-   "title": "Литовский суд взыскал 3 тыс. евро с государства за условия в центрах регистрации мигрантов",
+   "title": "ВС Литвы: LVAT присудил мигранту 3 тыс. евро за условия в регистрационном центре",
    "source": "LRT (LT)",
    "sources": [
     "15min",
@@ -193,19 +306,44 @@
    "status": "развивается"
   },
   {
-   "title": "С 1 января в Украине меняются налоги и растут пенсии",
-   "source": "Обозреватель ⚠",
+   "title": "Литва: ЕС-миграционный пакт перенесён в национальное право Сеймом",
+   "source": "LRT (LT)",
    "sources": [
-    "Обозреватель ⚠"
+    "LRT (LT)"
    ],
    "count": 2,
-   "topic": "Украина",
-   "time": "2026-12-19T02:15+02:00",
-   "url": "https://www.obozrevatel.com/section-ekonomika-glavnaya/fea/news-v-ukrayini-z-1-sichnya-zrostut-pensiyi-komu-i-na-skilky-pidvyshchat-vyplaty-19-12-2026.html",
+   "topic": "Литва",
+   "time": "2026-12-17T13:35+02:00",
+   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3147212/seimas-perkele-es-migracijos-pakto-reikalavimus-daugiau-patikros-solidarumo-mechanizmas",
    "status": "развивается"
   },
   {
-   "title": "Удары по Ростову-на-Дону и повреждения жилых домов",
+   "title": "Lietuvos paštas начинает логистику для Temu в Прибалтике",
+   "source": "Verslo žinios",
+   "sources": [
+    "Made in Vilnius",
+    "Verslo žinios"
+   ],
+   "count": 2,
+   "topic": "Литва",
+   "time": "2026-12-18T17:34+02:00",
+   "url": "https://www.vz.lt/logistika-ir-transportas/2026/12/18/lietuvos-pastas-teiks-logistikos-paslaugas-temu-naudotojams-baltijos-salyse-594442",
+   "status": "новое"
+  },
+  {
+   "title": "Литва: Банк Литвы запретил NomuPay Europe принимать новых клиентов",
+   "source": "Verslo žinios",
+   "sources": [
+    "Verslo žinios"
+   ],
+   "count": 1,
+   "topic": "Литва",
+   "time": "2026-12-18T19:49+02:00",
+   "url": "https://www.vz.lt/bankai-ir-draudimas/2026/12/18/nomupay-europe-del-galimu-pazeidimu-nurodyta-nepriimti-nauju-klientu-594440",
+   "status": "новое"
+  },
+  {
+   "title": "Атаки беспилотников на Ростов-на-Дону",
    "source": "Коммерсантъ (RU)",
    "sources": [
     "РИА Новости (RU)",
@@ -217,23 +355,37 @@
    "time": "2026-12-19T00:59+02:00",
    "url": "https://www.kommersant.ru/doc/9203433",
    "ru": true,
-   "status": "новое"
+   "status": "развивается"
   },
   {
-   "title": "Минобороны РФ сообщает об ударах по Украине и уничтожении дронов",
+   "title": "Взрывы в Харькове и атаки на суда в Черном море",
+   "source": "РИА Новости (RU)",
+   "sources": [
+    "Коммерсантъ (RU)",
+    "РИА Новости (RU)"
+   ],
+   "count": 3,
+   "topic": "Версия РФ",
+   "time": "2026-12-19T01:30+02:00",
+   "url": "https://ria.ru/20261219/harkov-2139656987.html",
+   "ru": true,
+   "status": "развивается"
+  },
+  {
+   "title": "Минобороны РФ о ходе боевых действий и ударах по ВСУ",
    "source": "Минобороны РФ (RU)",
    "sources": [
     "Минобороны РФ (RU)"
    ],
-   "count": 7,
+   "count": 6,
    "topic": "Версия РФ",
    "time": "2026-12-18T20:31+02:00",
    "url": "https://t.me/mod_russia/70047",
    "ru": true,
-   "status": "новое"
+   "status": "развивается"
   },
   {
-   "title": "Еврокомиссия рекомендовала перепроверить визы россиян",
+   "title": "Еврокомиссия рекомендовала перепроверить визы россиянам",
    "source": "Коммерсантъ (RU)",
    "sources": [
     "Коммерсантъ (RU)"
@@ -241,34 +393,21 @@
    "count": 2,
    "topic": "Версия РФ",
    "time": "2026-12-18T22:55+02:00",
-   "url": "https://www.kommersant.ru/doc/9203089",
+   "url": "https://www.kommersant.ru/doc/9203115",
    "ru": true,
-   "status": "новое"
+   "status": "развивается"
   },
   {
-   "title": "Харьков и Запорожье: взрывы, по версии РИА Новости",
-   "source": "РИА Новости (RU)",
+   "title": "Ограничения в аэропортах Перми, Уфы и Оренбурга",
+   "source": "ТАСС (RU)",
    "sources": [
-    "РИА Новости (RU)"
+    "РИА Новости (RU)",
+    "ТАСС (RU)"
    ],
-   "count": 3,
+   "count": 5,
    "topic": "Версия РФ",
-   "time": "2026-12-19T01:28+02:00",
-   "url": "https://ria.ru/20261219/harkov-2139656987.html",
-   "ru": true,
-   "status": "новое"
-  },
-  {
-   "title": "Беспилотники атаковали суда у Румынии и Германия: хакеры угрожают банкам",
-   "source": "Коммерсантъ (RU)",
-   "sources": [
-    "Коммерсантъ (RU)",
-    "РИА Новости (RU)"
-   ],
-   "count": 2,
-   "topic": "Версия РФ",
-   "time": "2026-12-19T02:01+02:00",
-   "url": "https://www.kommersant.ru/doc/9203434",
+   "time": "2026-12-19T01:09+02:00",
+   "url": "https://tass.ru/ekonomika/28434319",
    "ru": true,
    "status": "новое"
   }

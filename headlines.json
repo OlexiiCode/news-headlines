@@ -1,72 +1,24 @@
 {
- "updated": "2026-12-20T16:17+02:00",
+ "updated": "2026-12-20T21:14+02:00",
  "kind": "stories",
  "items": [
   {
-   "title": "Удар по Крымскому мосту: более 200 ракет и дронов, железнодорожная часть непригодна, Россия строит объездную дорогу",
+   "title": "Удар по Крымскому мосту 20 декабря: железнодорожная часть непригодна, Россия строит объездную дорогу",
    "source": "Українська правда",
    "sources": [
+    "Kyiv Independent",
     "Українська правда",
     "15min",
     "DW на русском",
-    "Kyiv Independent",
     "Обозреватель ⚠",
     "Межа"
    ],
-   "count": 9,
+   "count": 11,
    "topic": "Украина",
-   "time": "2026-12-20T15:21+02:00",
+   "time": "2026-12-20T20:29+02:00",
    "url": "https://www.pravda.com.ua/news/2026/12/20/8068610/",
    "since": "2026-12-18T04:01+02:00",
    "id": "S17",
-   "status": "развивается"
-  },
-  {
-   "title": "Залужный, по данным Bloomberg, готовится бросить вызов Зеленскому после ухода с поста посла в Британии",
-   "source": "15min",
-   "sources": [
-    "15min"
-   ],
-   "count": 1,
-   "topic": "Украина",
-   "time": "2026-12-19T22:32+02:00",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/bloomberg-zaluznas-ruosiasi-mesti-issuki-zelenskiui-57-2832758?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "since": "2026-12-18T19:17+02:00",
-   "id": "S16",
-   "status": "развивается"
-  },
-  {
-   "title": "Лубинец: Украина вернула почти 11 000 пленных, ещё 700 вернут до конца года; Россия впервые допустила посылки",
-   "source": "Українська правда",
-   "sources": [
-    "Українська правда",
-    "DW на русском",
-    "Обозреватель ⚠",
-    "Kyiv Independent"
-   ],
-   "count": 7,
-   "topic": "Украина",
-   "time": "2026-12-20T07:54+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/20/8068551/",
-   "since": "2026-12-19T23:50+02:00",
-   "id": "S69",
-   "status": "развивается"
-  },
-  {
-   "title": "Удары по Запорожью 20 декабря: погибли 3 человека, ранены 20, горит многоэтажка",
-   "source": "DW на русском",
-   "sources": [
-    "Українська правда",
-    "Kyiv Independent",
-    "15min",
-    "DW на русском"
-   ],
-   "count": 7,
-   "topic": "Украина",
-   "time": "2026-12-20T15:56+02:00",
-   "url": "https://www.dw.com/ru/удар-российской-армии-по-запорожью-трое-погибших-20-пострадавших/a-80267256?maca=rus-rss-ru-all-1126-xml-mrss",
-   "since": "2026-12-13T23:21+02:00",
-   "id": "S8",
    "status": "развивается"
   },
   {
@@ -82,20 +34,6 @@
    "since": "2026-12-16T05:59+02:00",
    "id": "S30",
    "status": "развивается"
-  },
-  {
-   "title": "Потери РФ с начала войны: 1 696 624 человека по данным Генштаба ВСУ",
-   "source": "Kyiv Independent",
-   "sources": [
-    "Kyiv Independent"
-   ],
-   "count": 1,
-   "topic": "Украина",
-   "time": "2026-12-20T09:48+02:00",
-   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-696-624-troops-in-ukraine-since-feb-24-2022/",
-   "since": "2026-12-19T09:52+02:00",
-   "id": "S64",
-   "status": "новое"
   },
   {
    "title": "Макрон предложил перемирие с 23 декабря по 8 января как путь к переговорам",
@@ -126,65 +64,51 @@
    "status": "развивается"
   },
   {
-   "title": "Магяр раскрыл план «Когти грифона» по изоляции Крыма",
+   "title": "Зеленский: ЕС выделит почти 10 млрд евро помощи до конца 2026 года",
    "source": "Kyiv Independent",
    "sources": [
     "Kyiv Independent"
    ],
    "count": 1,
    "topic": "Украина",
-   "time": "2026-12-19T18:41+02:00",
-   "url": "https://kyivindependent.com/exclusive-drone-chief-magyar-unveils-operation-griffins-claws-kyivs-master-plan-to-cut-off-crimea/",
-   "since": "2026-12-19T16:38+02:00",
-   "id": "S70",
-   "status": "развивается"
+   "time": "2026-12-20T17:09+02:00",
+   "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/",
+   "since": "2026-12-20T17:09+02:00",
+   "id": "S76",
+   "status": "новое"
   },
   {
-   "title": "СБУ назвала подозреваемым во взрыве авто в Киеве 66-летнего россиянина со связями со спецслужбами",
-   "source": "Kyiv Independent",
-   "sources": [
-    "DW на русском",
-    "Kyiv Independent"
-   ],
-   "count": 2,
-   "topic": "Украина",
-   "time": "2026-12-19T16:14+02:00",
-   "url": "https://kyivindependent.com/sbu-formally-identifies-suspect-behind-kyiv-car-bomb-attack-that-killed-3-military-servicemen/",
-   "since": "2026-12-19T10:16+02:00",
-   "id": "S71",
-   "status": "развивается"
-  },
-  {
-   "title": "Япония выделит Украине ещё 3,5 млрд долларов, сообщил Зеленский",
-   "source": "Kyiv Independent",
-   "sources": [
-    "Kyiv Independent"
-   ],
-   "count": 1,
-   "topic": "Украина",
-   "time": "2026-12-19T14:33+02:00",
-   "url": "https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/",
-   "since": "2026-12-19T12:23+02:00",
-   "id": "S62",
-   "status": "развивается"
-  },
-  {
-   "title": "Ночной удар по Харькову: 12 раненых, в том числе 5 детей, более 50 домов повреждено",
+   "title": "Лубинец: Украина вернула почти 11 000 пленных, ещё 700 вернут до конца года; Россия впервые допустила посылки",
    "source": "Українська правда",
    "sources": [
-    "Обозреватель ⚠",
-    "Українська правда"
+    "Українська правда",
+    "DW на русском",
+    "Обозреватель ⚠"
    ],
-   "count": 2,
+   "count": 6,
    "topic": "Украина",
-   "time": "2026-12-20T05:32+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/20/8068555/",
-   "since": "2026-12-20T04:53+02:00",
-   "id": "S75",
+   "time": "2026-12-20T07:54+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/20/8068551/",
+   "since": "2026-12-19T23:50+02:00",
+   "id": "S69",
    "status": "развивается"
   },
   {
-   "title": "Взрыв на заводе Prva iskra в Сербии 12 декабря: погибших 16, Евроюст подключился, NYT называет виновной военную разведку РФ",
+   "title": "Залужный по данным Bloomberg готовится бросить вызов Зеленскому после отставки с поста посла в Британии",
+   "source": "15min",
+   "sources": [
+    "15min"
+   ],
+   "count": 1,
+   "topic": "Украина",
+   "time": "2026-12-19T22:32+02:00",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/bloomberg-zaluznas-ruosiasi-mesti-issuki-zelenskiui-57-2832758?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "since": "2026-12-18T19:17+02:00",
+   "id": "S16",
+   "status": "развивается"
+  },
+  {
+   "title": "Взрыв на заводе Prva iskra в Сербии: погибших 16, Евроюст подключился, разведка США винит ГРУ РФ",
    "source": "DW на русском",
    "sources": [
     "DW на русском",
@@ -198,36 +122,6 @@
    "url": "https://www.dw.com/ru/nyt-разведка-сша-считает-рф-ответственной-за-взрывы-в-сербии/a-80267035?maca=rus-rss-ru-all-1126-xml-mrss",
    "since": "2026-12-14T03:39+02:00",
    "id": "S1",
-   "status": "развивается"
-  },
-  {
-   "title": "Во Франции протесты из-за стоимости жизни: около 73 000 участников, 662 задержаны",
-   "source": "DW на русском",
-   "sources": [
-    "15min",
-    "DW на русском"
-   ],
-   "count": 2,
-   "topic": "Мир",
-   "time": "2026-12-20T09:30+02:00",
-   "url": "https://www.dw.com/ru/протесты-во-франции-десятки-тысяч-участников-сотни-задержанных/a-80267182?maca=rus-rss-ru-all-1126-xml-mrss",
-   "since": "2026-12-20T01:41+02:00",
-   "id": "S72",
-   "status": "развивается"
-  },
-  {
-   "title": "Тысячи протестуют в Тель-Авиве против правительства Айзенкота; Нетаньяху призвал его свергнуть",
-   "source": "DW на русском",
-   "sources": [
-    "Українська правда",
-    "DW на русском"
-   ],
-   "count": 2,
-   "topic": "Мир",
-   "time": "2026-12-20T06:14+02:00",
-   "url": "https://www.dw.com/ru/в-израиле-прошли-новые-протесты-против-правительства-айзенкота/a-80267227?maca=rus-rss-ru-all-1126-xml-mrss",
-   "since": "2026-12-13T00:35+02:00",
-   "id": "S3",
    "status": "развивается"
   },
   {
@@ -247,17 +141,18 @@
    "status": "развивается"
   },
   {
-   "title": "Трамп одобрил продажу Израилю оружия почти на 6 млрд долларов, несмотря на протесты в Конгрессе",
-   "source": "15min",
+   "title": "СБУ назвала подозреваемым во взрыве авто в Киеве 66-летнего россиянина со связями со спецслужбами",
+   "source": "Kyiv Independent",
    "sources": [
-    "15min"
+    "DW на русском",
+    "Kyiv Independent"
    ],
-   "count": 1,
-   "topic": "Мир",
-   "time": "2026-12-19T20:33+02:00",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/baltieji-rumai-patvirtino-6-mlrd-jav-doleriu-vertes-ginklu-pardavima-izraeliui-57-2832730?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "since": "2026-12-19T10:36+02:00",
-   "id": "S61",
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-19T16:14+02:00",
+   "url": "https://kyivindependent.com/sbu-formally-identifies-suspect-behind-kyiv-car-bomb-attack-that-killed-3-military-servicemen/",
+   "since": "2026-12-19T10:16+02:00",
+   "id": "S71",
    "status": "развивается"
   },
   {
@@ -279,19 +174,123 @@
    "source": "LRT (LT)",
    "sources": [
     "Kyiv Independent",
-    "Verslo žinios",
-    "LRT (LT)"
+    "LRT (LT)",
+    "Verslo žinios"
    ],
-   "count": 5,
+   "count": 4,
    "topic": "Литва",
    "time": "2026-12-19T18:15+02:00",
-   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3149072/matonis-dar-du-kontrabandiniai-balionai-rasti-prienu-rajone-itariamieji-sulaikyti",
+   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3149065/kontrabandiniam-balionui-atsitrenkus-i-lektuva-vitkausko-zinia-ir-vienas-yra-per-daug",
    "since": "2026-12-19T10:33+02:00",
    "id": "S73",
    "status": "развивается"
   },
   {
-   "title": "Атаки БПЛА на Киев 20 декабря: уламки на Голосеевском районе, один раненый",
+   "title": "Япония выделит Украине ещё 3,5 млрд долларов на бюджетную поддержку через Всемирный банк",
+   "source": "Kyiv Independent",
+   "sources": [
+    "Kyiv Independent"
+   ],
+   "count": 1,
+   "topic": "Украина",
+   "time": "2026-12-19T14:33+02:00",
+   "url": "https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/",
+   "since": "2026-12-19T14:33+02:00",
+   "id": "S77",
+   "status": "развивается"
+  },
+  {
+   "title": "Тысячи протестуют в Тель-Авиве против правительства Айзенкота; Нетаньяху призвал его свергнуть",
+   "source": "Українська правда",
+   "sources": [
+    "Українська правда",
+    "DW на русском"
+   ],
+   "count": 2,
+   "topic": "Мир",
+   "time": "2026-12-20T06:14+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/20/8068566/",
+   "since": "2026-12-13T00:35+02:00",
+   "id": "S3",
+   "status": "развивается"
+  },
+  {
+   "title": "Трамп одобрил продажу Израилю оружия на 6 млрд долларов, несмотря на протесты в Конгрессе",
+   "source": "15min",
+   "sources": [
+    "15min"
+   ],
+   "count": 1,
+   "topic": "Мир",
+   "time": "2026-12-19T20:33+02:00",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/baltieji-rumai-patvirtino-6-mlrd-jav-doleriu-vertes-ginklu-pardavima-izraeliui-57-2832730?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "since": "2026-12-19T10:36+02:00",
+   "id": "S61",
+   "status": "развивается"
+  },
+  {
+   "title": "Во Франции протесты из-за стоимости жизни: около 73 000 участников, 662 задержаны",
+   "source": "DW на русском",
+   "sources": [
+    "15min",
+    "DW на русском"
+   ],
+   "count": 2,
+   "topic": "Мир",
+   "time": "2026-12-20T09:30+02:00",
+   "url": "https://www.dw.com/ru/протесты-во-франции-десятки-тысяч-участников-сотни-задержанных/a-80267182?maca=rus-rss-ru-all-1126-xml-mrss",
+   "since": "2026-12-20T01:41+02:00",
+   "id": "S72",
+   "status": "развивается"
+  },
+  {
+   "title": "Русские удары по Запорожью 20 декабря: погибли 3 человека, ранены 20, горит многоэтажка",
+   "source": "DW на русском",
+   "sources": [
+    "Kyiv Independent",
+    "Українська правда",
+    "15min",
+    "DW на русском"
+   ],
+   "count": 7,
+   "topic": "Украина",
+   "time": "2026-12-20T18:11+02:00",
+   "url": "https://www.dw.com/ru/удар-российской-армии-по-запорожью-трое-погибших-20-пострадавших/a-80267256?maca=rus-rss-ru-all-1126-xml-mrss",
+   "since": "2026-12-13T23:21+02:00",
+   "id": "S8",
+   "status": "развивается"
+  },
+  {
+   "title": "Ночной удар по Харькову: 12 раненых, в том числе 5 детей, более 50 домов повреждено",
+   "source": "Українська правда",
+   "sources": [
+    "Обозреватель ⚠",
+    "Українська правда"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-20T05:32+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/20/8068555/",
+   "since": "2026-12-20T04:53+02:00",
+   "id": "S75",
+   "status": "развивается"
+  },
+  {
+   "title": "Потери РФ с начала войны: 1 696 624 человека по данным Генштаба ВСУ",
+   "source": "Kyiv Independent",
+   "sources": [
+    "Kyiv Independent"
+   ],
+   "count": 1,
+   "topic": "Украина",
+   "time": "2026-12-20T09:48+02:00",
+   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-696-624-troops-in-ukraine-since-feb-24-2022/",
+   "since": "2026-12-19T09:52+02:00",
+   "id": "S64",
+   "status": "развивается"
+  },
+  {
+   "title": "Атаки БПЛА на Киев 20 декабря: уламки упали на Голосеевский район, один раненый",
    "source": "Реальний Київ",
    "sources": [
     "Реальний Київ"
@@ -305,49 +304,36 @@
    "status": "развивается"
   },
   {
-   "title": "Минобороны РФ заявило о перехвате 488 украинских беспилотников за ночь над регионами и Черным морем",
-   "source": "Минобороны РФ (RU)",
-   "sources": [
-    "Минобороны РФ (RU)"
-   ],
-   "count": 5,
-   "topic": "Версия РФ",
-   "time": "2026-12-20T08:14+02:00",
-   "url": "https://t.me/mod_russia/70115",
-   "ru": true,
-   "status": "развивается"
-  },
-  {
-   "title": "РИА Новости: в Анапе два человека пострадали при атаке беспилотников ВСУ",
+   "title": "Российские источники сообщают об атаках беспилотников на Анапу и Крым: в Анапе пострадали два человека, задерживаются поезда на Крымский мост",
    "source": "Коммерсантъ (RU)",
    "sources": [
     "РИА Новости (RU)",
     "Коммерсантъ (RU)",
     "ТАСС (RU)"
    ],
-   "count": 3,
+   "count": 5,
    "topic": "Версия РФ",
-   "time": "2026-12-20T09:48+02:00",
+   "time": "2026-12-20T09:50+02:00",
    "url": "https://www.kommersant.ru/doc/9203815",
    "ru": true,
    "status": "развивается"
   },
   {
-   "title": "РИА Новости: из-за атаки ВСУ на Крымский мост задерживаются четыре поезда, в Севастополе приостановили автобусы",
-   "source": "РИА Новости (RU)",
+   "title": "Минобороны РФ заявило о перехвате 488 украинских беспилотников за ночь и об ударах по транспортной и портовой инфраструктуре ВСУ",
+   "source": "Минобороны РФ (RU)",
    "sources": [
-    "ТАСС (RU)",
-    "РИА Новости (RU)"
+    "Минобороны РФ (RU)",
+    "ТАСС (RU)"
    ],
-   "count": 2,
+   "count": 5,
    "topic": "Версия РФ",
-   "time": "2026-12-20T09:50+02:00",
-   "url": "https://ria.ru/20261220/poezd-2139833086.html",
+   "time": "2026-12-20T09:40+02:00",
+   "url": "https://t.me/mod_russia/70114",
    "ru": true,
    "status": "развивается"
   },
   {
-   "title": "Коммерсантъ: Макрон предложил перемирие между РФ и Украиной с 23 декабря по 8 января",
+   "title": "Макрон предложил перемирие между РФ и Украиной с 23 декабря по 8 января; Пентагон и администрация Трампа, по сообщениям, видят позитивные сигналы",
    "source": "Коммерсантъ (RU)",
    "sources": [
     "Коммерсантъ (RU)"
@@ -360,7 +346,7 @@
    "status": "развивается"
   },
   {
-   "title": "ТАСС со ссылкой на Telegraph: Залужный отверг предложения Зеленского о сотрудничестве",
+   "title": "Российские СМИ сообщают, что Залужный отклонил предложения Зеленского о сотрудничестве",
    "source": "ТАСС (RU)",
    "sources": [
     "ТАСС (RU)",
@@ -372,6 +358,19 @@
    "url": "https://tass.ru/mezhdunarodnaya-panorama/28435935",
    "ru": true,
    "status": "развивается"
+  },
+  {
+   "title": "Российские СМИ сообщают о самолете НАТО, более часа летавшем у границ Белоруссии, Польши и Украины; в Латвии, по их данным, заявили о провале плана помощи Киеву",
+   "source": "РИА Новости (RU)",
+   "sources": [
+    "РИА Новости (RU)"
+   ],
+   "count": 3,
+   "topic": "Версия РФ",
+   "time": "2026-12-20T09:39+02:00",
+   "url": "https://ria.ru/20261220/samolet-2139832907.html",
+   "ru": true,
+   "status": "новое"
   }
  ]
 }

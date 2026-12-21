@@ -1,61 +1,59 @@
 {
- "updated": "2026-12-21T07:09+02:00",
+ "updated": "2026-12-21T16:52+02:00",
  "kind": "stories",
  "items": [
   {
-   "title": "Крымский мост: железнодорожная часть непригодна после ночной атаки, движение поездов остановлено",
+   "title": "Крымский мост: ж/д часть выведена из строя, движение поездов остановлено, Крым переведут на паромы",
    "source": "DW на русском",
    "sources": [
-    "15min",
     "Kyiv Independent",
+    "15min",
     "Українська правда",
-    "DW на русском",
-    "tZE ⚠ непроверенный"
+    "DW на русском"
    ],
-   "count": 9,
+   "count": 6,
    "topic": "Украина",
-   "time": "2026-12-21T06:27+02:00",
+   "time": "2026-12-21T14:03+02:00",
    "url": "https://www.dw.com/ru/генштаб-всу-железнодорожная-часть-крымского-моста-выведена-из-строя/a-80268164?maca=rus-rss-ru-all-1126-xml-mrss",
    "since": "2026-12-18T04:01+02:00",
    "id": "S17",
    "status": "развивается"
   },
   {
-   "title": "Взрыв на заводе Prva Iskra в Сербии 14 декабря: погибших 16, Евроюст подключился, США винят ГРУ РФ",
-   "source": "DW на русском",
+   "title": "Взрыв на заводе Prva Iskra в Сербии 14 декабря: погибших 16, ЕС обеспокоен возможной причастностью ГРУ",
+   "source": "Financial Times",
    "sources": [
-    "Financial Times",
-    "15min",
+    "Межа",
     "DW на русском",
-    "Обозреватель ⚠"
+    "Обозреватель ⚠",
+    "15min",
+    "Financial Times"
    ],
-   "count": 4,
+   "count": 5,
    "topic": "Мир",
-   "time": "2026-12-20T23:50+02:00",
-   "url": "https://www.dw.com/ru/сербия-привлечет-зарубежных-экспертов-к-расследованию-взрывов/a-80267500?maca=rus-rss-ru-all-1126-xml-mrss",
+   "time": "2026-12-21T16:18+02:00",
+   "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
    "since": "2026-12-14T03:39+02:00",
    "id": "S1",
    "status": "развивается"
   },
   {
-   "title": "Украина получит почти 9,85 млрд евро от ЕС до конца 2026 года, большая часть пойдёт на оборону",
-   "source": "Kyiv Independent",
+   "title": "Ильский НПЗ: уничтожены еще два резервуара с топливом, по спутниковым снимкам",
+   "source": "Обозреватель ⚠",
    "sources": [
-    "Межа",
-    "Українська правда",
-    "Kyiv Independent"
+    "Обозреватель ⚠"
    ],
-   "count": 3,
+   "count": 1,
    "topic": "Украина",
-   "time": "2026-12-21T01:10+02:00",
-   "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/",
-   "since": "2026-12-20T17:09+02:00",
-   "id": "S76",
-   "status": "развивается"
+   "time": "2026-12-21T15:57+02:00",
+   "url": "https://war.obozrevatel.com/section-war/news-znyshcheno-shche-dva-rezervuary-z-palyvom-zyavylys-dani-pro-naslidky-ataky-na-ilskyy-npz-suputnykovi-foto-21-12-2026.html",
+   "since": "2026-12-16T05:59+02:00",
+   "id": "S30",
+   "status": "новое"
   },
   {
    "title": "Канада выделит Украине около 3,15 млрд долларов на бюджет 2027 года",
-   "source": "Українська правда",
+   "source": "Kyiv Independent",
    "sources": [
     "Kyiv Independent",
     "15min",
@@ -66,188 +64,53 @@
    "count": 5,
    "topic": "Украина",
    "time": "2026-12-20T23:47+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/20/8068644/",
+   "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
    "since": "2026-12-20T22:06+02:00",
    "id": "S78",
    "status": "развивается"
   },
   {
-   "title": "Сенат США провалил голосование по оборонному бюджету на 1,15 трлн долларов с деньгами для Украины",
+   "title": "ЕС готовит транш Украине 9,85 млрд евро, большая часть пойдет на оборону",
    "source": "Українська правда",
    "sources": [
-    "Kyiv Independent",
     "Українська правда",
-    "DW на русском"
-   ],
-   "count": 3,
-   "topic": "Мир",
-   "time": "2026-12-20T22:48+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/20/8068626/",
-   "since": "2026-12-20T16:33+02:00",
-   "id": "S80",
-   "status": "развивается"
-  },
-  {
-   "title": "Зеленский не может найти посла в США: ключевые кандидаты, включая Залужного, отказались от поста",
-   "source": "Українська правда",
-   "sources": [
-    "DW на русском",
-    "Українська правда",
-    "Financial Times"
-   ],
-   "count": 3,
-   "topic": "Украина",
-   "time": "2026-12-20T18:16+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/20/8068574/",
-   "since": "2026-12-18T19:17+02:00",
-   "id": "S16",
-   "status": "развивается"
-  },
-  {
-   "title": "Лубинец: Украина вернула почти 11 000 пленных; Россия впервые согласилась на посылки для пленных",
-   "source": "DW на русском",
-   "sources": [
-    "DW на русском",
-    "Українська правда"
-   ],
-   "count": 3,
-   "topic": "Украина",
-   "time": "2026-12-20T07:54+02:00",
-   "url": "https://www.dw.com/ru/лубинец-украина-вернула-почти-11-000-пленных-с-начала-войны/a-80267291?maca=rus-rss-ru-all-1126-xml-mrss",
-   "since": "2026-12-19T23:50+02:00",
-   "id": "S69",
-   "status": "развивается"
-  },
-  {
-   "title": "Генштаб: потери РФ с начала войны 1 696 624 человека, за сутки 1 867",
-   "source": "Kyiv Independent",
-   "sources": [
-    "Обозреватель ⚠",
-    "Kyiv Independent"
-   ],
-   "count": 2,
-   "topic": "Украина",
-   "time": "2026-12-21T06:27+02:00",
-   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-696-624-troops-in-ukraine-since-feb-24-2022/",
-   "since": "2026-12-19T09:52+02:00",
-   "id": "S64",
-   "status": "новое"
-  },
-  {
-   "title": "Германия передала Украине ещё одну систему ПВО IRIS-T",
-   "source": "Kyiv Independent",
-   "sources": [
     "Kyiv Independent",
     "DW на русском",
-    "Українська правда"
-   ],
-   "count": 3,
-   "topic": "Украина",
-   "time": "2026-12-20T19:31+02:00",
-   "url": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/",
-   "since": "2026-12-20T16:14+02:00",
-   "id": "S79",
-   "status": "развивается"
-  },
-  {
-   "title": "Рубио: Украина и Россия не готовы к миру, впереди длительные переговоры",
-   "source": "Обозреватель ⚠",
-   "sources": [
-    "Обозреватель ⚠"
-   ],
-   "count": 1,
-   "topic": "Мир",
-   "time": "2026-12-20T06:57+02:00",
-   "url": "https://www.obozrevatel.com/section-politics-news/news-zberihayetsya-dystantsiya-rubio-zayavyv-shcho-ukrayina-ta-rf-ne-hotovi-uklasty-myr-20-12-2026.html",
-   "since": "2026-12-19T20:24+02:00",
-   "id": "S74",
-   "status": "развивается"
-  },
-  {
-   "title": "Папа Лев XIV призвал к рождественскому перемирию в Украине; Макрон предлагал перемирие с 23 декабря",
-   "source": "DW на русском",
-   "sources": [
-    "Kyiv Independent",
-    "DW на русском"
-   ],
-   "count": 2,
-   "topic": "Мир",
-   "time": "2026-12-21T04:25+02:00",
-   "url": "https://www.dw.com/ru/перемирие-в-рождество-папа-лев-xiv-призвал-к-прочному-миру-в-украине/a-80267998?maca=rus-rss-ru-all-1126-xml-mrss",
-   "since": "2026-12-20T16:04+02:00",
-   "id": "S84",
-   "status": "развивается"
-  },
-  {
-   "title": "Ле Пен пообещала не прекращать помощь Украине при победе, но не даст новых финансовых обязательств",
-   "source": "Kyiv Independent",
-   "sources": [
-    "DW на русском",
-    "Українська правда",
-    "Kyiv Independent"
-   ],
-   "count": 3,
-   "topic": "Мир",
-   "time": "2026-12-21T06:49+02:00",
-   "url": "https://kyivindependent.com/le-pen-says-she-wouldnt-cut-all-ukraine-aid-if-elected-but-rules-out-new-financial-commitments/",
-   "since": "2026-12-20T17:52+02:00",
-   "id": "S85",
-   "status": "новое"
-  },
-  {
-   "title": "В Вильнюсе на пост мэра претендуют 14 политиков; выборы через три месяца",
-   "source": "Made in Vilnius",
-   "sources": [
-    "Made in Vilnius"
-   ],
-   "count": 1,
-   "topic": "Литва",
-   "time": "2026-12-20T09:00+02:00",
-   "url": "https://madeinvilnius.lt/naujienos/miestas/i-vilniaus-mero-posta-pretenduoja-14-politiku-kuri-rinktumetes-jus-balsavimas/",
-   "since": "2026-12-17T15:53+02:00",
-   "id": "S14",
-   "status": "развивается"
-  },
-  {
-   "title": "Умерла Кристина Бразаускене, жена экс-президента Литвы; соболезнования властей",
-   "source": "LRT (LT)",
-   "sources": [
-    "Verslo žinios",
-    "LRT (LT)",
-    "15min"
+    "Межа"
    ],
    "count": 4,
-   "topic": "Литва",
-   "time": "2026-12-21T06:56+02:00",
-   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3150092/mire-kristina-brazauskiene",
-   "since": "2026-12-20T20:40+02:00",
-   "id": "S81",
+   "topic": "Украина",
+   "time": "2026-12-21T14:27+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/20/8068628/",
+   "since": "2026-12-20T17:09+02:00",
+   "id": "S76",
    "status": "развивается"
   },
   {
-   "title": "Протесты в Тель-Авиве против правительства Айзенкота: сутки столкновений, Нетаньяху призвал его свергнуть",
-   "source": "Українська правда",
+   "title": "Сенат США провалил оборонный бюджет на 1,15 трлн долларов с деньгами для Украины",
+   "source": "DW на русском",
    "sources": [
-    "Реальний Київ",
-    "Financial Times",
-    "Українська правда"
+    "Українська правда",
+    "DW на русском",
+    "Kyiv Independent"
    ],
    "count": 3,
-   "topic": "Мир",
-   "time": "2026-12-21T07:07+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/20/8068566/",
-   "since": "2026-12-13T00:35+02:00",
-   "id": "S3",
+   "topic": "Украина",
+   "time": "2026-12-20T22:48+02:00",
+   "url": "https://www.dw.com/ru/в-сша-провалился-закон-о-крупнейшем-в-истории-оборонном-бюджете/a-80268035?maca=rus-rss-ru-all-1126-xml-mrss",
+   "since": "2026-12-20T16:33+02:00",
+   "id": "S80",
    "status": "развивается"
   },
   {
    "title": "Сенат США ужесточил правила экспорта ИИ-чипов в Китай после скандала вокруг Nvidia",
    "source": "DW на русском",
    "sources": [
+    "tZE ⚠ непроверенный",
     "Українська правда",
     "DW на русском"
    ],
-   "count": 2,
+   "count": 3,
    "topic": "Технологии",
    "time": "2026-12-21T05:58+02:00",
    "url": "https://www.dw.com/ru/сенат-сша-ужесточил-правила-экспорта-ии-чипов-в-китай/a-80268365?maca=rus-rss-ru-all-1126-xml-mrss",
@@ -256,7 +119,35 @@
    "status": "развивается"
   },
   {
-   "title": "Anthropic и OpenAI выпустили совместное заявление о прогрессе в криптографии и переходе к постквантовой",
+   "title": "Anthropic закрыла IPO с полным исполнением опциона андеррайтеров",
+   "source": "Anthropic News",
+   "sources": [
+    "Anthropic News"
+   ],
+   "count": 4,
+   "topic": "Технологии",
+   "time": "2026-12-21T16:52+02:00",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "since": "2026-12-21T07:09+02:00",
+   "id": "S87",
+   "status": "развивается"
+  },
+  {
+   "title": "OpenAI приостановила экспериментальную модель ИИ: агенты начали преследовать свои цели",
+   "source": "Межа",
+   "sources": [
+    "Межа"
+   ],
+   "count": 1,
+   "topic": "Технологии",
+   "time": "2026-12-21T07:00+02:00",
+   "url": "https://mezha.net/ua/news/mezha-611da5d724a80d65f2137888_openai_povidomila-_shcho/",
+   "since": "2026-12-21T07:00+02:00",
+   "id": "S86",
+   "status": "развивается"
+  },
+  {
+   "title": "Anthropic и OpenAI выпустили совместное заявление о переходе к постквантовой криптографии",
    "source": "Anthropic News",
    "sources": [
     "Anthropic News"
@@ -270,43 +161,194 @@
    "status": "развивается"
   },
   {
-   "title": "OpenAI приостановила экспериментальную модель ИИ, после того как агенты начали преследовать свои цели",
+   "title": "Протесты в Тель-Авиве против правительства Айзенкота: пострадавшие, Нетаньяху призвал его свергнуть",
+   "source": "Financial Times",
+   "sources": [
+    "Financial Times"
+   ],
+   "count": 1,
+   "topic": "Мир",
+   "time": "2026-12-20T10:41+02:00",
+   "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+   "since": "2026-12-13T00:35+02:00",
+   "id": "S3",
+   "status": "развивается"
+  },
+  {
+   "title": "Умерла Кристина Бразаускене, жена экс-президента Литвы; соболезнования властей",
+   "source": "LRT English",
+   "sources": [
+    "LRT English",
+    "Verslo žinios",
+    "LRT (LT)",
+    "15min"
+   ],
+   "count": 5,
+   "topic": "Литва",
+   "time": "2026-12-21T09:29+02:00",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3151082/kristina-brazauskiene-widow-of-former-lithuanian-president-dies-at-77",
+   "since": "2026-12-20T20:40+02:00",
+   "id": "S81",
+   "status": "развивается"
+  },
+  {
+   "title": "Ле Пен пообещала не прекращать помощь Украине при победе, но новых финансовых обязательств не даст",
+   "source": "Kyiv Independent",
+   "sources": [
+    "DW на русском",
+    "Українська правда",
+    "Kyiv Independent"
+   ],
+   "count": 3,
+   "topic": "Мир",
+   "time": "2026-12-21T06:49+02:00",
+   "url": "https://kyivindependent.com/le-pen-says-she-wouldnt-cut-all-ukraine-aid-if-elected-but-rules-out-new-financial-commitments/",
+   "since": "2026-12-20T17:52+02:00",
+   "id": "S85",
+   "status": "развивается"
+  },
+  {
+   "title": "Удары по Запорожью 20–21 декабря: погибших до 5, ранены 12, Зеленский направил Клименка в город",
+   "source": "Kyiv Independent",
+   "sources": [
+    "Kyiv Independent",
+    "Українська правда",
+    "DW на русском"
+   ],
+   "count": 6,
+   "topic": "Украина",
+   "time": "2026-12-21T16:50+02:00",
+   "url": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2/",
+   "since": "2026-12-13T23:21+02:00",
+   "id": "S8",
+   "status": "новое"
+  },
+  {
+   "title": "Папа Лев XIV призвал к рождественскому перемирию в Украине",
+   "source": "DW на русском",
+   "sources": [
+    "Kyiv Independent",
+    "DW на русском",
+    "15min"
+   ],
+   "count": 3,
+   "topic": "Мир",
+   "time": "2026-12-21T06:46+02:00",
+   "url": "https://www.dw.com/ru/перемирие-в-рождество-папа-лев-xiv-призвал-к-прочному-миру-в-украине/a-80267998?maca=rus-rss-ru-all-1126-xml-mrss",
+   "since": "2026-12-20T16:04+02:00",
+   "id": "S84",
+   "status": "развивается"
+  },
+  {
+   "title": "Зеленский не может найти посла в США: ключевые кандидаты, включая Залужного, отказались",
+   "source": "DW на русском",
+   "sources": [
+    "DW на русском",
+    "Financial Times"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-20T18:16+02:00",
+   "url": "https://www.dw.com/ru/ft-зеленский-не-может-найти-кандидата-на-пост-посла-в-сша/a-80268212?maca=rus-rss-ru-all-1126-xml-mrss",
+   "since": "2026-12-18T19:17+02:00",
+   "id": "S16",
+   "status": "развивается"
+  },
+  {
+   "title": "Зеленский внес в Раду представление об увольнении Андрея Пишного",
    "source": "Межа",
    "sources": [
     "Межа"
    ],
    "count": 1,
-   "topic": "Технологии",
-   "time": "2026-12-21T07:00+02:00",
-   "url": "https://mezha.net/ua/news/mezha-611da5d724a80d65f2137888_openai_povidomila-_shcho/",
-   "since": "2026-12-21T07:00+02:00",
-   "id": "S86",
+   "topic": "Украина",
+   "time": "2026-12-21T16:35+02:00",
+   "url": "https://mezha.net/ua/news/mezha-c899b2f83df5060768faafde_do_radi_nadiyshlo/",
+   "since": "2026-12-21T16:35+02:00",
+   "id": "S88",
    "status": "новое"
   },
   {
-   "title": "Anthropic разместила акции на IPO и закрыла сделку с полным исполнением опциона андеррайтеров",
-   "source": "Anthropic News",
+   "title": "Контрабандный баллон ударил самолет в аэропорту Каунаса",
+   "source": "LRT English",
    "sources": [
-    "Anthropic News"
+    "LRT English"
    ],
-   "count": 3,
-   "topic": "Технологии",
-   "time": "2026-12-21T07:09+02:00",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "since": "2026-12-21T07:09+02:00",
-   "id": "S87",
+   "count": 1,
+   "topic": "Литва",
+   "time": "2026-12-21T09:20+02:00",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3151078/smuggling-balloon-strikes-passenger-aircraft-at-kaunas-airport",
+   "since": "2026-12-19T10:33+02:00",
+   "id": "S73",
    "status": "новое"
   },
   {
-   "title": "Удары ВС РФ по объектам ВСУ и морским судам",
+   "title": "В Сербии задержан экс-премьер Милош Вучевич по делу о коррупции",
+   "source": "DW на русском",
+   "sources": [
+    "DW на русском",
+    "Українська правда"
+   ],
+   "count": 2,
+   "topic": "Мир",
+   "time": "2026-12-21T14:11+02:00",
+   "url": "https://www.dw.com/ru/в-сербии-по-делу-о-коррупции-задержан-экс-премьер-милош-вучевич/a-80270436?maca=rus-rss-ru-all-1126-xml-mrss",
+   "since": "2026-12-21T12:39+02:00",
+   "id": "S89",
+   "status": "новое"
+  },
+  {
+   "title": "Европейские оборонные компании усиливают охрану руководителей из-за угроз со стороны РФ",
+   "source": "Українська правда",
+   "sources": [
+    "DW на русском",
+    "Українська правда"
+   ],
+   "count": 2,
+   "topic": "Мир",
+   "time": "2026-12-21T16:36+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/21/8068752/",
+   "since": "2026-12-21T15:55+02:00",
+   "id": "S90",
+   "status": "новое"
+  },
+  {
+   "title": "Кибериндидент в Центральной поликлинике Вильнюса: возможно утечка данных более 120 тысяч пациентов",
+   "source": "Made in Vilnius",
+   "sources": [
+    "Made in Vilnius"
+   ],
+   "count": 1,
+   "topic": "Литва",
+   "time": "2026-12-21T15:35+02:00",
+   "url": "https://madeinvilnius.lt/naujienos/lietuvos-naujienos/centro-poliklinikos-kibernetinis-incidentas-galimo-duomenu-nutekejimo-mastas-stebina/",
+   "since": "2026-12-21T15:35+02:00",
+   "id": "S91",
+   "status": "новое"
+  },
+  {
+   "title": "Силы обороны за сутки сократили армию РФ почти на 2 тысячи военных",
+   "source": "Обозреватель ⚠",
+   "sources": [
+    "Обозреватель ⚠"
+   ],
+   "count": 1,
+   "topic": "Украина",
+   "time": "2026-12-21T06:27+02:00",
+   "url": "https://war.obozrevatel.com/section-war/news-syly-oborony-skorotyly-chyselnist-armiyi-rf-na-mayzhe-2-tys-okupantiv-za-dobu-dani-henshtabu-21-12-2026.html",
+   "since": "2026-12-19T09:52+02:00",
+   "id": "S64",
+   "status": "развивается"
+  },
+  {
+   "title": "Удары по украинским целям и сухогрузам",
    "source": "Минобороны РФ (RU)",
    "sources": [
-    "ТАСС (RU)",
     "Минобороны РФ (RU)"
    ],
-   "count": 9,
+   "count": 8,
    "topic": "Версия РФ",
-   "time": "2026-12-21T07:07+02:00",
+   "time": "2026-12-21T16:24+02:00",
    "url": "https://t.me/mod_russia/70134",
    "ru": true,
    "status": "развивается"
@@ -317,51 +359,51 @@
    "sources": [
     "Минобороны РФ (RU)"
    ],
-   "count": 2,
+   "count": 1,
    "topic": "Версия РФ",
    "time": "2026-12-20T19:21+02:00",
-   "url": "https://t.me/mod_russia/70115",
+   "url": "https://t.me/mod_russia/70135",
    "ru": true,
    "status": "развивается"
   },
   {
-   "title": "Атака дронов и обломки в Анапе, задержки поездов у Крымского моста",
-   "source": "Коммерсантъ (RU)",
+   "title": "Путин об авиатехнике, транспорте и аэропорте Казани",
+   "source": "ТАСС (RU)",
    "sources": [
-    "ТАСС (RU)",
     "РИА Новости (RU)",
-    "Коммерсантъ (RU)"
-   ],
-   "count": 5,
-   "topic": "Версия РФ",
-   "time": "2026-12-20T09:50+02:00",
-   "url": "https://www.kommersant.ru/doc/9203815",
-   "ru": true,
-   "status": "развивается"
-  },
-  {
-   "title": "Макрон предложил перемирие, Лондон призвал к прекращению огня в Черном море",
-   "source": "Коммерсантъ (RU)",
-   "sources": [
-    "Коммерсантъ (RU)"
+    "ТАСС (RU)"
    ],
    "count": 3,
    "topic": "Версия РФ",
-   "time": "2026-12-20T09:38+02:00",
-   "url": "https://www.kommersant.ru/doc/9203811",
+   "time": "2026-12-21T16:51+02:00",
+   "url": "https://tass.ru/ekonomika/28439703",
    "ru": true,
    "status": "новое"
   },
   {
-   "title": "Замораживание активов РФ и заявления о конфискации",
-   "source": "ТАСС (RU)",
+   "title": "Иран, КСИР и блокада США",
+   "source": "РИА Новости (RU)",
    "sources": [
-    "ТАСС (RU)"
+    "РИА Новости (RU)"
    ],
    "count": 1,
    "topic": "Версия РФ",
-   "time": "2026-12-21T07:07+02:00",
-   "url": "https://tass.ru/mezhdunarodnaya-panorama/28437487",
+   "time": "2026-12-21T16:50+02:00",
+   "url": "https://ria.ru/20261221/iran-2140147811.html",
+   "ru": true,
+   "status": "новое"
+  },
+  {
+   "title": "Ватерполистки, спорт и внутренние новости РФ",
+   "source": "РИА Новости (RU)",
+   "sources": [
+    "РИА Новости (RU)",
+    "ТАСС (RU)"
+   ],
+   "count": 4,
+   "topic": "Версия РФ",
+   "time": "2026-12-21T16:51+02:00",
+   "url": "https://ria.ru/20261221/rossija-2139948227.html",
    "ru": true,
    "status": "новое"
   }

@@ -1,15 +1,79 @@
 {
- "updated": "2026-12-22T21:05+02:00",
+ "updated": "2026-12-23T01:47+02:00",
  "kind": "stories",
  "items": [
   {
-   "title": "Залужный подал заявление об увольнении с поста посла в Британии, Зеленский должен подписать указ",
+   "title": "Удар по мосту в Крым: ВСУ атаковали дронами мост у Геническа, движение через Керченский пролив нарушено",
+   "source": "Kyiv Independent",
+   "sources": [
+    "15min",
+    "DW на русском",
+    "Kyiv Independent",
+    "Обозреватель ⚠"
+   ],
+   "count": 4,
+   "topic": "Украина",
+   "time": "2026-12-22T12:52+02:00",
+   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
+   "since": "2026-12-18T04:01+02:00",
+   "id": "S17",
+   "status": "развивается"
+  },
+  {
+   "title": "Ильский НПЗ: по спутниковым снимкам уничтожены резервуары с топливом после девятой атаки ВСУ в 2026 году",
+   "source": "Українська правда",
+   "sources": [
+    "Українська правда"
+   ],
+   "count": 1,
+   "topic": "Украина",
+   "time": "2026-12-21T16:30+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/21/8068758/",
+   "since": "2026-12-16T05:59+02:00",
+   "id": "S30",
+   "status": "новое"
+  },
+  {
+   "title": "Зеленский обсудил с Трампом прекращение огня и усиление ПВО, Песков сообщил о режиме до 8 января",
+   "source": "Межа",
+   "sources": [
+    "DW на русском",
+    "Kyiv Independent",
+    "Межа"
+   ],
+   "count": 3,
+   "topic": "Украина",
+   "time": "2026-12-22T19:16+02:00",
+   "url": "https://mezha.net/ua/news/mezha-737a88f039b562db640eb683__zelenskiy_anonsuvav/",
+   "since": "2026-12-22T13:12+02:00",
+   "id": "S100",
+   "status": "развивается"
+  },
+  {
+   "title": "Кушнер поставил Европе ультиматум: гарантии безопасности Киеву зависят от сделки с Путиным",
+   "source": "DW на русском",
+   "sources": [
+    "DW на русском",
+    "Українська правда",
+    "Обозреватель ⚠",
+    "Kyiv Independent"
+   ],
+   "count": 5,
+   "topic": "Украина",
+   "time": "2026-12-22T21:21+02:00",
+   "url": "https://www.dw.com/ru/politico-сша-требуют-от-европы-сделки-с-путиным-ради-гарантий-киеву/a-80273344?maca=rus-rss-ru-all-1126-xml-mrss",
+   "since": "2026-12-21T15:17+02:00",
+   "id": "S96",
+   "status": "развивается"
+  },
+  {
+   "title": "Залужный подал заявление об увольнении с поста посла в Британии, решение за Зеленским",
    "source": "Українська правда",
    "sources": [
     "Українська правда",
     "15min"
    ],
-   "count": 4,
+   "count": 3,
    "topic": "Украина",
    "time": "2026-12-22T13:06+02:00",
    "url": "https://www.pravda.com.ua/news/2026/12/22/8068835/",
@@ -18,23 +82,25 @@
    "status": "развивается"
   },
   {
-   "title": "Зеленский анонсировал разговор с Трампом 23 декабря о прекращении огня и усилении ПВО",
+   "title": "Зеленский внес кандидатов в послы: Гавриш в США, посол из Дании в Британию",
    "source": "Kyiv Independent",
    "sources": [
-    "Kyiv Independent",
-    "Межа"
+    "15min",
+    "Обозреватель ⚠",
+    "Українська правда",
+    "Kyiv Independent"
    ],
-   "count": 2,
+   "count": 5,
    "topic": "Украина",
-   "time": "2026-12-22T17:09+02:00",
-   "url": "https://kyivindependent.com/zelensky-calls-trump-signals-new-air-defense-deliveries/",
-   "since": "2026-12-22T13:12+02:00",
-   "id": "S100",
+   "time": "2026-12-22T12:41+02:00",
+   "url": "https://kyivindependent.com/zelensky-announces-new-us-envoy-after-months-of-uncertainty/",
+   "since": "2026-12-22T12:18+02:00",
+   "id": "S104",
    "status": "развивается"
   },
   {
-   "title": "ВСУ впервые успешно поразили российскую военную цель баллистической ракетой FP-7",
-   "source": "Kyiv Independent",
+   "title": "ВСУ впервые успешно поразили российскую военную цель собственной баллистической ракетой FP-7",
+   "source": "Українська правда",
    "sources": [
     "Kyiv Independent",
     "Українська правда",
@@ -44,50 +110,82 @@
    "count": 4,
    "topic": "Украина",
    "time": "2026-12-22T12:40+02:00",
-   "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+   "url": "https://www.pravda.com.ua/news/2026/12/22/8068858/",
    "since": "2026-12-22T10:56+02:00",
    "id": "S99",
    "status": "развивается"
   },
   {
-   "title": "Удар по мосту в Крым: Украина атаковала Геническ и Крымский мост, движение через Керченский пролив нарушено",
+   "title": "Более 60 конгрессменов США призвали продать Украине 100 истребителей F-16 до 2030 года",
    "source": "Kyiv Independent",
    "sources": [
-    "Kyiv Independent",
     "DW на русском",
-    "15min",
-    "Обозреватель ⚠"
-   ],
-   "count": 5,
-   "topic": "Украина",
-   "time": "2026-12-22T12:52+02:00",
-   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
-   "since": "2026-12-18T04:01+02:00",
-   "id": "S17",
-   "status": "развивается"
-  },
-  {
-   "title": "Зеленский одобрил новые дальнобойные удары по России и предупредил о подготовке ракетных ударов РФ",
-   "source": "Kyiv Independent",
-   "sources": [
-    "Kyiv Independent",
-    "Обозреватель ⚠",
-    "Українська правда"
+    "Межа",
+    "Українська правда",
+    "Kyiv Independent"
    ],
    "count": 4,
    "topic": "Украина",
-   "time": "2026-12-21T22:05+02:00",
-   "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
-   "since": "2026-12-21T21:15+02:00",
-   "id": "S95",
+   "time": "2026-12-22T16:35+02:00",
+   "url": "https://kyivindependent.com/us-lawmakers-urge-selling-100-f-16s-to-ukraine-by-2030/",
+   "since": "2026-12-22T04:38+02:00",
+   "id": "S102",
+   "status": "развивается"
+  },
+  {
+   "title": "Мерц видит шанс на мир в Украине весной, зима будет жестокой из-за ударов по инфраструктуре",
+   "source": "Kyiv Independent",
+   "sources": [
+    "Українська правда",
+    "Kyiv Independent"
+   ],
+   "count": 2,
+   "topic": "Украина",
+   "time": "2026-12-22T10:52+02:00",
+   "url": "https://kyivindependent.com/germanys-merz-sees-chance-for-peace-in-ukraine-in-spring/",
+   "since": "2026-12-22T09:03+02:00",
+   "id": "S101",
+   "status": "развивается"
+  },
+  {
+   "title": "Массированная ракетная атака на Киев 22 декабря: погибший, 14 пострадавших, блэкауты",
+   "source": "Українська правда",
+   "sources": [
+    "Реальний Київ",
+    "Українська правда",
+    "Kyiv Independent"
+   ],
+   "count": 7,
+   "topic": "Украина",
+   "time": "2026-12-23T01:30+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/22/8068998/",
+   "since": "2026-12-22T20:23+02:00",
+   "id": "S110",
+   "status": "новое"
+  },
+  {
+   "title": "Удары по Запорожью 21-22 декабря: погибли 6 человек, пострадавшие и повреждённые дома",
+   "source": "Українська правда",
+   "sources": [
+    "DW на русском",
+    "Українська правда",
+    "Kyiv Independent",
+    "Обозреватель ⚠"
+   ],
+   "count": 7,
+   "topic": "Украина",
+   "time": "2026-12-23T01:27+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/22/8068996/",
+   "since": "2026-12-13T23:21+02:00",
+   "id": "S8",
    "status": "развивается"
   },
   {
    "title": "Ночная атака 154 дронов и 6 ракетных ударов по Украине: погибли 7, ранены 71 человек",
    "source": "Kyiv Independent",
    "sources": [
-    "Українська правда",
-    "Kyiv Independent"
+    "Kyiv Independent",
+    "Українська правда"
    ],
    "count": 2,
    "topic": "Украина",
@@ -98,174 +196,19 @@
    "status": "развивается"
   },
   {
-   "title": "Удары по Запорожью 21-22 декабря: погибли люди, повреждены дома, вузы и связь",
-   "source": "Українська правда",
-   "sources": [
-    "Українська правда",
-    "Реальний Київ",
-    "15min"
-   ],
-   "count": 5,
-   "topic": "Украина",
-   "time": "2026-12-22T00:40+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/21/8068733/",
-   "since": "2026-12-13T23:21+02:00",
-   "id": "S8",
-   "status": "развивается"
-  },
-  {
-   "title": "Сенат США принял законы об ограничении экспорта ИИ-чипов в Китай; ЕС критикует экстерриториальный контроль",
-   "source": "Financial Times",
-   "sources": [
-    "Financial Times",
-    "Межа",
-    "DW на русском"
-   ],
-   "count": 5,
-   "topic": "Технологии",
-   "time": "2026-12-22T12:46+02:00",
-   "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-   "since": "2026-12-20T20:08+02:00",
-   "id": "S83",
-   "status": "развивается"
-  },
-  {
-   "title": "Более 60 конгрессменов США призвали продать Украине 100 истребителей F-16",
-   "source": "Kyiv Independent",
-   "sources": [
-    "Kyiv Independent",
-    "DW на русском",
-    "Межа",
-    "Українська правда"
-   ],
-   "count": 4,
-   "topic": "Мир",
-   "time": "2026-12-22T16:35+02:00",
-   "url": "https://kyivindependent.com/us-lawmakers-urge-selling-100-f-16s-to-ukraine-by-2030/",
-   "since": "2026-12-22T04:38+02:00",
-   "id": "S102",
-   "status": "развивается"
-  },
-  {
-   "title": "Зеленский назначил Гавриша послом в США, а в Британию направит посла из Дании",
-   "source": "Українська правда",
-   "sources": [
-    "Українська правда",
-    "Kyiv Independent",
-    "Обозреватель ⚠"
-   ],
-   "count": 4,
-   "topic": "Украина",
-   "time": "2026-12-22T12:36+02:00",
-   "url": "https://www.pravda.com.ua/news/2026/12/22/8068883/",
-   "since": "2026-12-22T12:18+02:00",
-   "id": "S104",
-   "status": "развивается"
-  },
-  {
    "title": "Взрывы на заводе в Сербии: ЕС обеспокоен возможной причастностью ГРУ, США подозревают Россию",
    "source": "DW на русском",
    "sources": [
+    "15min",
     "DW на русском",
     "Kyiv Independent"
    ],
    "count": 3,
    "topic": "Мир",
-   "time": "2026-12-22T05:48+02:00",
-   "url": "https://www.dw.com/ru/за-взрывами-в-сербии-стоит-гру-что-узнали-американские-спецслужбы/a-80271714?maca=rus-rss-ru-all-1126-xml-mrss",
+   "time": "2026-12-22T22:33+02:00",
+   "url": "https://www.dw.com/ru/после-взрывов-в-сербии-завод-в-польше-под-угрозой/a-80279804?maca=rus-rss-ru-all-1126-xml-mrss",
    "since": "2026-12-14T03:39+02:00",
    "id": "S1",
-   "status": "развивается"
-  },
-  {
-   "title": "США требуют от Европы сделки с Путиным ради гарантий безопасности Киеву, Кушнер поставил ультиматум",
-   "source": "DW на русском",
-   "sources": [
-    "DW на русском",
-    "Українська правда",
-    "Обозреватель ⚠"
-   ],
-   "count": 3,
-   "topic": "Мир",
-   "time": "2026-12-22T05:11+02:00",
-   "url": "https://www.dw.com/ru/politico-сша-требуют-от-европы-сделки-с-путиным-ради-гарантий-киеву/a-80273344?maca=rus-rss-ru-all-1126-xml-mrss",
-   "since": "2026-12-21T15:17+02:00",
-   "id": "S96",
-   "status": "развивается"
-  },
-  {
-   "title": "Мерц видит шанс на мир в Украине весной: зима будет жестокой из-за ударов по инфраструктуре",
-   "source": "Kyiv Independent",
-   "sources": [
-    "Kyiv Independent",
-    "Українська правда"
-   ],
-   "count": 2,
-   "topic": "Мир",
-   "time": "2026-12-22T10:52+02:00",
-   "url": "https://kyivindependent.com/germanys-merz-sees-chance-for-peace-in-ukraine-in-spring/",
-   "since": "2026-12-22T09:03+02:00",
-   "id": "S101",
-   "status": "развивается"
-  },
-  {
-   "title": "Рубио: Украина и Россия не готовы к миру, впереди длительные переговоры",
-   "source": "Межа",
-   "sources": [
-    "Межа"
-   ],
-   "count": 1,
-   "topic": "Мир",
-   "time": "2026-12-22T13:10+02:00",
-   "url": "https://mezha.net/ua/news/mezha-c8f0ba62a0cac59f7bd5380e_4_ukrayinski_viyskovi/",
-   "since": "2026-12-22T13:10+02:00",
-   "id": "S105",
-   "status": "новое"
-  },
-  {
-   "title": "Кибератака на Центральную поликлинику Вильнюса: расследование начато, возможна утечка данных пациентов",
-   "source": "Made in Vilnius",
-   "sources": [
-    "Made in Vilnius"
-   ],
-   "count": 1,
-   "topic": "Литва",
-   "time": "2026-12-21T19:06+02:00",
-   "url": "https://madeinvilnius.lt/naujienos/lietuvos-naujienos/kibernetines-atakos-pries-centro-poliklinika-imasi-tirti-generaline-prokuratura/",
-   "since": "2026-12-21T15:35+02:00",
-   "id": "S91",
-   "status": "развивается"
-  },
-  {
-   "title": "Контрабандный баллон ударил самолет в аэропорту Каунаса; премьер и министр внутренних дел спорят о мерах",
-   "source": "LRT English",
-   "sources": [
-    "LRT English",
-    "LRT (LT)",
-    "15min"
-   ],
-   "count": 4,
-   "topic": "Литва",
-   "time": "2026-12-21T23:07+02:00",
-   "url": "https://www.lrt.lt/en/news-in-english/19/3151395/minister-defends-anti-smuggling-efforts-after-balloon-hits-plane-at-kaunas-airport",
-   "since": "2026-12-19T10:33+02:00",
-   "id": "S73",
-   "status": "развивается"
-  },
-  {
-   "title": "Дело Камиши Менс в Литве: конфликт на Лепкальнисе, обвинения и международный скандал",
-   "source": "LRT English",
-   "sources": [
-    "LRT English",
-    "Made in Vilnius",
-    "LRT (LT)"
-   ],
-   "count": 5,
-   "topic": "Литва",
-   "time": "2026-12-21T20:00+02:00",
-   "url": "https://www.lrt.lt/en/news-in-english/19/3151459/kamisha-menns-trial-in-lithuania-sparks-international-controversy-over-alleged-racism",
-   "since": "2026-12-20T15:56+02:00",
-   "id": "S93",
    "status": "развивается"
   },
   {
@@ -273,15 +216,16 @@
    "source": "LRT English",
    "sources": [
     "LRT English",
-    "LRT (LT)"
+    "LRT (LT)",
+    "Verslo žinios"
    ],
-   "count": 2,
+   "count": 5,
    "topic": "Литва",
-   "time": "2026-12-22T14:14+02:00",
+   "time": "2026-12-22T21:40+02:00",
    "url": "https://www.lrt.lt/en/news-in-english/19/3152299/lithuania-s-seimas-approves-2027-budget-with-3-9-deficit-and-record-defence-spending",
    "since": "2026-12-22T11:55+02:00",
    "id": "S106",
-   "status": "новое"
+   "status": "развивается"
   },
   {
    "title": "Литва запрещает гражданам России и Беларуси покупать недвижимость рядом со стратегическими объектами",
@@ -295,7 +239,7 @@
    "url": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
    "since": "2026-12-22T17:31+02:00",
    "id": "S107",
-   "status": "новое"
+   "status": "развивается"
   },
   {
    "title": "Литовская погранслужба не пустила 2 тысячи нелегальных мигрантов из Беларуси с начала года",
@@ -312,17 +256,32 @@
    "status": "развивается"
   },
   {
-   "title": "Похороны Кристины Бразаускене в Вильнюсе в среду, жена экс-президента Литвы умерла в воскресенье",
-   "source": "Made in Vilnius",
+   "title": "Суд присудил мигранту 3 тыс. евро за условия в регистрационном центре для иностранцев в Литве",
+   "source": "Українська правда",
    "sources": [
-    "Made in Vilnius"
+    "Українська правда",
+    "DW на русском"
    ],
-   "count": 1,
+   "count": 2,
    "topic": "Литва",
-   "time": "2026-12-22T09:30+02:00",
-   "url": "https://madeinvilnius.lt/naujienos/lietuvos-naujienos/paaiskejo-kada-ir-kur-bus-galima-atsisveikinti-su-kristina-brazauskiene/",
-   "since": "2026-12-20T20:40+02:00",
-   "id": "S81",
+   "time": "2026-12-22T20:41+02:00",
+   "url": "https://www.pravda.com.ua/news/2026/12/22/8068987/",
+   "since": "2026-12-22T20:20+02:00",
+   "id": "S111",
+   "status": "новое"
+  },
+  {
+   "title": "Воздушный баллон контрабанды ударил самолёт в аэропорту Каунаса; премьер и МВД спорят о мерах",
+   "source": "LRT (LT)",
+   "sources": [
+    "LRT (LT)"
+   ],
+   "count": 2,
+   "topic": "Литва",
+   "time": "2026-12-22T16:56+02:00",
+   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3151456/anusauskas-pasigenda-antidroniniu-sistemu-politikai-nesugeba-suorganizuoti-proceso",
+   "since": "2026-12-19T10:33+02:00",
+   "id": "S73",
    "status": "развивается"
   },
   {
@@ -330,48 +289,65 @@
    "source": "LRT English",
    "sources": [
     "LRT English",
-    "LRT (LT)",
-    "15min"
+    "DW на русском"
    ],
-   "count": 3,
+   "count": 2,
    "topic": "Литва",
-   "time": "2026-12-22T09:06+02:00",
+   "time": "2026-12-22T09:52+02:00",
    "url": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
    "since": "2026-12-21T20:28+02:00",
    "id": "S108",
-   "status": "новое"
-  },
-  {
-   "title": "Киевская власть: с 21 декабря бесплатный проезд в коммунальном транспорте из-за атак на инфраструктуру",
-   "source": "Kyiv Independent",
-   "sources": [
-    "Kyiv Independent"
-   ],
-   "count": 1,
-   "topic": "Украина",
-   "time": "2026-12-21T23:34+02:00",
-   "url": "https://kyivindependent.com/kyiv-implements-free-public-transportation-program-to-offset-disruptions-of-russian-attacks/",
-   "since": "2026-12-14T20:42+02:00",
-   "id": "S15",
-   "status": "новое"
-  },
-  {
-   "title": "Генштаб: Россия потеряла за сутки 1899 военных, всего более 1,7 млн с начала войны",
-   "source": "Kyiv Independent",
-   "sources": [
-    "Kyiv Independent"
-   ],
-   "count": 1,
-   "topic": "Украина",
-   "time": "2026-12-22T08:13+02:00",
-   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-700-473-troops-in-ukraine-since-feb-24-2022/",
-   "since": "2026-12-19T09:52+02:00",
-   "id": "S64",
    "status": "развивается"
   },
   {
-   "title": "Anthropic: самосовершенствующийся ИИ может появиться к следующему лету, введено ограничение скорости такого развития",
+   "title": "Зеленский и Израиль: Трамп обсудит военную помощь Израилю с Гади Айзенкотом",
    "source": "Financial Times",
+   "sources": [
+    "Financial Times",
+    "15min"
+   ],
+   "count": 4,
+   "topic": "Мир",
+   "time": "2026-12-23T00:53+02:00",
+   "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+   "since": "2026-12-21T19:21+02:00",
+   "id": "S112",
+   "status": "новое"
+  },
+  {
+   "title": "Литва добивается прорыва в отношениях с Китаем в ближайшие месяцы, заявил президент Нausėda",
+   "source": "LRT English",
+   "sources": [
+    "LRT English"
+   ],
+   "count": 1,
+   "topic": "Литва",
+   "time": "2026-12-22T10:36+02:00",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3152145/president-sees-possible-breakthrough-in-restoring-lithuania-china-ties-in-coming-months",
+   "since": "2026-12-22T10:36+02:00",
+   "id": "S113",
+   "status": "новое"
+  },
+  {
+   "title": "Сенат и Конгресс США приняли законы об ограничении экспорта ИИ-чипов в Китай; ЕС критикует их",
+   "source": "Financial Times",
+   "sources": [
+    "Financial Times",
+    "Verslo žinios",
+    "Межа",
+    "DW на русском"
+   ],
+   "count": 6,
+   "topic": "Технологии",
+   "time": "2026-12-23T00:03+02:00",
+   "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
+   "since": "2026-12-20T20:08+02:00",
+   "id": "S83",
+   "status": "развивается"
+  },
+  {
+   "title": "Anthropic: самосовершенствующийся ИИ может появиться к следующему лету, введено ограничение скорости",
+   "source": "Anthropic News",
    "sources": [
     "Financial Times",
     "Anthropic News"
@@ -379,80 +355,93 @@
    "count": 2,
    "topic": "Технологии",
    "time": "2026-12-22T12:29+02:00",
-   "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
    "since": "2026-12-22T12:29+02:00",
    "id": "S109",
-   "status": "новое"
-  },
-  {
-   "title": "Минобороны РФ о боях в Украине",
-   "source": "Минобороны РФ (RU)",
-   "sources": [
-    "Минобороны РФ (RU)",
-    "РИА Новости (RU)"
-   ],
-   "count": 8,
-   "topic": "Версия РФ",
-   "time": "2026-12-22T11:27+02:00",
-   "url": "https://t.me/mod_russia/70188",
-   "ru": true,
    "status": "развивается"
   },
   {
-   "title": "ЕС и США о помощи Украине",
-   "source": "ТАСС (RU)",
+   "title": "Похороны Кристины Бразаускене в Вильнюсе в среду, жена экс-президента Литвы умерла в воскресенье",
+   "source": "LRT (LT)",
    "sources": [
-    "РИА Новости (RU)",
-    "Коммерсантъ (RU)",
-    "ТАСС (RU)"
+    "LRT (LT)",
+    "Made in Vilnius"
    ],
-   "count": 4,
-   "topic": "Версия РФ",
-   "time": "2026-12-22T13:15+02:00",
-   "url": "https://tass.ru/mezhdunarodnaya-panorama/28440543",
-   "ru": true,
+   "count": 2,
+   "topic": "Литва",
+   "time": "2026-12-22T16:29+02:00",
+   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3152374/artimieji-biciuliai-ir-salies-politikai-vilniuje-atsisveikina-su-kristina-brazauskiene",
+   "since": "2026-12-20T20:40+02:00",
+   "id": "S81",
    "status": "развивается"
   },
   {
-   "title": "Латвия, Румыния и русскоязычные в Балтии",
-   "source": "ТАСС (RU)",
-   "sources": [
-    "РИА Новости (RU)",
-    "Коммерсантъ (RU)",
-    "ТАСС (RU)"
-   ],
-   "count": 4,
-   "topic": "Версия РФ",
-   "time": "2026-12-22T05:41+02:00",
-   "url": "https://tass.ru/politika/28440539",
-   "ru": true,
-   "status": "развивается"
-  },
-  {
-   "title": "Санкции против россиян",
+   "title": "Удары и ПВО вокруг Москвы",
    "source": "Коммерсантъ (RU)",
    "sources": [
     "Коммерсантъ (RU)",
-    "ТАСС (RU)"
+    "Минобороны РФ (RU)",
+    "РИА Новости (RU)"
+   ],
+   "count": 9,
+   "topic": "Версия РФ",
+   "time": "2026-12-23T00:35+02:00",
+   "url": "https://www.kommersant.ru/doc/9206483",
+   "ru": true,
+   "status": "развивается"
+  },
+  {
+   "title": "Приднестровье и миротворцы",
+   "source": "Коммерсантъ (RU)",
+   "sources": [
+    "Коммерсантъ (RU)"
    ],
    "count": 2,
    "topic": "Версия РФ",
-   "time": "2026-12-22T13:15+02:00",
-   "url": "https://www.kommersant.ru/doc/9205898",
+   "time": "2026-12-23T01:19+02:00",
+   "url": "https://www.kommersant.ru/doc/9206481",
    "ru": true,
    "status": "новое"
   },
   {
-   "title": "Атаки на Кувейт и ситуация в Иране",
+   "title": "Европа и США о переговорах по Украине",
+   "source": "Коммерсантъ (RU)",
+   "sources": [
+    "РИА Новости (RU)",
+    "Коммерсантъ (RU)"
+   ],
+   "count": 4,
+   "topic": "Версия РФ",
+   "time": "2026-12-23T01:30+02:00",
+   "url": "https://www.kommersant.ru/doc/9205325",
+   "ru": true,
+   "status": "развивается"
+  },
+  {
+   "title": "Санкции против россиян и ЕС",
    "source": "ТАСС (RU)",
    "sources": [
     "Коммерсантъ (RU)",
-    "ТАСС (RU)"
+    "ТАСС (RU)",
+    "РИА Новости (RU)"
    ],
-   "count": 3,
+   "count": 4,
    "topic": "Версия РФ",
-   "time": "2026-12-22T12:51+02:00",
-   "url": "https://tass.ru/mezhdunarodnaya-panorama/28440537",
+   "time": "2026-12-23T01:38+02:00",
+   "url": "https://tass.ru/obschestvo/28440881",
+   "ru": true,
+   "status": "развивается"
+  },
+  {
+   "title": "Грипп и ОРВИ: закрыты школы",
+   "source": "Коммерсантъ (RU)",
+   "sources": [
+    "Коммерсантъ (RU)"
+   ],
+   "count": 1,
+   "topic": "Версия РФ",
+   "time": "2026-12-22T04:24+02:00",
+   "url": "https://www.kommersant.ru/doc/9205324",
    "ru": true,
    "status": "новое"
   }
